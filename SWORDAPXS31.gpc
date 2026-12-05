@@ -1,0 +1,4021 @@
+/*
+
+SWORD APX Updated S31
+
+*/
+
+
+data(0x4F,0x66,0x66,0x00,0x4F,0x6E,0x00,0x46,0x61,0x69,0x64,0x65,0x41,0x70,0x78,0x53,0x32,0x39,0x00,0x46,0x61,0x69,0x64,0x65,0x41,0x50,0x58,0x00,0x46,0x50,0x53,0x20,0x53,0x63,0x72,0x69,0x70,0x74,0x00,0x56,0x65,0x72,0x73,0x69,0x6F,0x6E,0x00,0x41,0x69,0x6D,0x20,0x41,0x73,0x73,0x69,0x73,0x74,0x00,0x43,0x6F,0x6E,0x74,0x72,0x6F,0x6C,0x6C,0x65,0x72,0x00,0x4F,0x70,0x74,0x69,0x6F,0x6E,0x73,0x00,0x53,0x65,0x74,0x74,0x69,0x6E,0x67,0x73,0x00,0x41,0x69,0x6D,0x20,0x41,0x73,0x73,0x69,0x73,0x74,0x00,0x41,0x69,0x6D,0x20,0x41,0x73,0x73,0x69,0x73,0x74,0x20,0x53,0x69,0x7A,0x65,0x00,0x41,0x69,0x6D,0x20,0x41,0x73,0x73,0x69,0x73,0x74,0x20,0x53,0x70,0x65,0x65,0x64,0x00,0x42,0x6F,0x6F,0x73,0x74,0x20,0x4F,0x6E,0x20,0x46,0x69,0x72,0x65,0x00,0x42,0x6F,0x6F,0x73,0x74,0x20,0x53,0x69,0x7A,0x65,0x00,0x42,0x6F,0x6F,0x73,0x74,0x20,0x53,0x70,0x65,0x65,0x64,0x00,0x53,0x74,0x72,0x61,0x66,0x65,0x20,0x41,0x73,0x73,0x69,0x73,0x74,0x00,0x53,0x74,0x72,0x61,0x66,0x65,0x20,0x53,0x69,0x7A,0x65,0x00,0x53,0x74,0x72,0x61,0x66,0x65,0x20,
+0x53,0x70,0x65,0x65,0x64,0x00,0x42,0x75,0x74,0x74,0x6F,0x6E,0x20,0x4C,0x61,0x79,0x6F,0x75,0x74,0x00,0x53,0x74,0x69,0x63,0x6B,0x20,0x4C,0x61,0x79,0x6F,0x75,0x74,0x00,0x4C,0x6F,0x6F,0x6B,0x20,0x53,0x65,0x6E,0x73,0x69,0x74,0x69,0x76,0x69,0x74,0x79,0x00,0x41,0x44,0x53,0x20,0x53,0x65,0x6E,0x73,0x69,0x74,0x69,0x76,0x69,0x74,0x79,0x00,0x43,0x72,0x6F,0x75,0x63,0x68,0x20,0x42,0x75,0x74,0x74,0x6F,0x6E,0x00,0x54,0x72,0x69,0x67,0x67,0x65,0x72,0x20,0x44,0x65,0x61,0x64,0x7A,0x6F,0x6E,0x65,0x73,0x00,0x52,0x65,0x73,0x70,0x6F,0x6E,0x73,0x65,0x20,0x43,0x75,0x72,0x76,0x65,0x00,0x44,0x65,0x61,0x64,0x7A,0x6F,0x6E,0x65,0x20,0x4C,0x65,0x66,0x74,0x00,0x44,0x65,0x61,0x64,0x7A,0x6F,0x6E,0x65,0x20,0x52,0x69,0x67,0x68,0x74,0x00,0x49,0x6E,0x76,0x65,0x72,0x74,0x65,0x64,0x00,0x41,0x75,0x74,0x6F,0x20,0x50,0x69,0x6E,0x67,0x00,0x42,0x75,0x6E,0x6E,0x79,0x20,0x48,0x6F,0x70,0x00,0x43,0x72,0x6F,0x75,0x63,0x68,0x20,0x53,0x68,0x6F,0x74,0x00,0x42,0x6C,0x6F,0x63,0x6B,0x20,0x56,0x69,0x62,0x72,0x61,0x74,0x69,0x6F,0x6E,0x00,0x44,
+0x65,0x76,0x69,0x63,0x65,0x20,0x56,0x4D,0x20,0x53,0x70,0x65,0x65,0x64,0x00,0x50,0x61,0x75,0x73,0x65,0x64,0x00,0x49,0x6E,0x76,0x65,0x6E,0x74,0x6F,0x72,0x79,0x00,0x48,0x6F,0x6C,0x73,0x74,0x65,0x72,0x65,0x64,0x00,0x4D,0x61,0x70,0x00,0x43,0x68,0x61,0x74,0x00,0x53,0x75,0x70,0x70,0x6C,0x79,0x20,0x42,0x6F,0x78,0x00,0x42,0x61,0x72,0x72,0x65,0x6C,0x3A,0x20,0x00,0x53,0x63,0x6F,0x70,0x65,0x3A,0x20,0x00,0x4E,0x6F,0x6E,0x65,0x00,0x57,0x68,0x69,0x74,0x65,0x00,0x42,0x6C,0x75,0x65,0x00,0x50,0x75,0x72,0x70,0x6C,0x65,0x00,0x00,0x31,0x78,0x00,0x32,0x78,0x00,0x33,0x78,0x00,0x34,0x78,0x00,0x31,0x78,0x00,0x32,0x78,0x00,0x33,0x78,0x00,0x34,0x78,0x00,0x50,0x53,0x00,0x53,0x68,0x61,0x72,0x65,0x00,0x4F,0x70,0x74,0x69,0x6F,0x6E,0x73,0x00,0x52,0x31,0x00,0x52,0x32,0x00,0x52,0x33,0x00,0x4C,0x31,0x00,0x4C,0x32,0x00,0x4C,0x33,0x00,0x00,0x00,0x00,0x00,0x55,0x70,0x00,0x44,0x6F,0x77,0x6E,0x00,0x4C,0x65,0x66,0x74,0x00,0x52,0x69,0x67,0x68,0x74,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x54,0x6F,0x75,0x63,0x68,
+0x00,0x00,0x00,0x46,0x69,0x6E,0x67,0x65,0x72,0x31,0x00,0x00,0x00,0x46,0x69,0x6E,0x67,0x65,0x72,0x32,0x00,0x00,0x00,0x00,0x00,0x58,0x62,0x6F,0x78,0x00,0x56,0x69,0x65,0x77,0x00,0x4D,0x65,0x6E,0x75,0x00,0x52,0x42,0x00,0x52,0x54,0x00,0x52,0x53,0x00,0x4C,0x42,0x00,0x4C,0x54,0x00,0x4C,0x53,0x00,0x00,0x00,0x00,0x00,0x55,0x70,0x00,0x44,0x6F,0x77,0x6E,0x00,0x4C,0x65,0x66,0x74,0x00,0x52,0x69,0x67,0x68,0x74,0x00,0x59,0x00,0x42,0x00,0x41,0x00,0x58,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x53,0x79,0x6E,0x63,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x50,0x52,0x31,0x00,0x50,0x52,0x32,0x00,0x50,0x4C,0x31,0x00,0x50,0x4C,0x32,0x00,0x41,0x44,0x53,0x00,0x46,0x69,0x72,0x65,0x00,0x54,0x61,0x63,0x74,0x69,0x63,0x61,0x6C,0x00,0x50,0x69,0x6E,0x67,0x00,0x48,0x6F,0x6C,0x73,0x74,0x65,0x72,0x00,0x43,0x72,0x6F,0x75,0x63,0x68,0x00,0x4A,0x75,0x6D,0x70,0x00,0x4D,0x65,0x6C,0x65,0x65,0x00,0x4D,0x61,0x70,0x00,0x49,0x6E,0x74,0x65,0x72,0x61,0x63,0x74,0x00,0x53,0x70,0x72,0x69,0x6E,0x74,0x00,0x43,0x6C,0x61,0x73,0x73,0x69,0x63,0x00,0x4C,
+0x69,0x6E,0x65,0x61,0x72,0x00,0x50,0x65,0x72,0x20,0x4F,0x70,0x74,0x69,0x63,0x00,0x56,0x65,0x72,0x79,0x20,0x4C,0x6F,0x77,0x00,0x4C,0x6F,0x77,0x00,0x44,0x65,0x66,0x61,0x75,0x6C,0x74,0x00,0x48,0x69,0x67,0x68,0x00,0x56,0x65,0x72,0x79,0x20,0x48,0x69,0x67,0x68,0x00,0x53,0x75,0x70,0x65,0x72,0x20,0x48,0x69,0x67,0x68,0x00,0x55,0x6C,0x74,0x72,0x61,0x00,0x55,0x6C,0x74,0x72,0x61,0x20,0x48,0x69,0x67,0x68,0x00,0x4E,0x6F,0x6E,0x65,0x00,0x44,0x65,0x66,0x61,0x75,0x6C,0x74,0x00,0x4D,0x6F,0x64,0x65,0x72,0x61,0x74,0x65,0x00,0x48,0x69,0x67,0x68,0x00,0x4D,0x61,0x78,0x00,0x48,0x6F,0x6C,0x64,0x00,0x54,0x6F,0x67,0x67,0x6C,0x65,0x00,0x50,0x72,0x69,0x6D,0x61,0x72,0x79,0x00,0x53,0x65,0x63,0x6F,0x6E,0x64,0x61,0x72,0x79,0x00,0x47,0x72,0x6F,0x75,0x6E,0x64,0x20,0x4C,0x6F,0x6F,0x74,0x00,0x41,0x52,0x00,0x53,0x4D,0x47,0x00,0x4C,0x4D,0x47,0x00,0x4F,0x74,0x68,0x65,0x72,0x00,0x46,0x6C,0x61,0x74,0x6C,0x69,0x6E,0x65,0x00,0x48,0x61,0x76,0x6F,0x63,0x00,0x48,0x65,0x6D,0x6C,0x6F,0x6B,0x00,0x4E,0x65,0x6D,0x65,0x73,0x69,0x73,0x00,
+0x4E,0x65,0x6D,0x20,0x43,0x68,0x61,0x72,0x67,0x65,0x00,0x52,0x2D,0x33,0x30,0x31,0x00,0x41,0x6C,0x74,0x65,0x72,0x6E,0x61,0x74,0x6F,0x72,0x00,0x41,0x6C,0x74,0x65,0x72,0x20,0x44,0x62,0x6C,0x00,0x43,0x2E,0x41,0x2E,0x52,0x2E,0x00,0x50,0x72,0x6F,0x77,0x6C,0x20,0x41,0x75,0x74,0x6F,0x00,0x50,0x72,0x6F,0x77,0x6C,0x20,0x42,0x75,0x72,0x73,0x74,0x00,0x52,0x2D,0x39,0x39,0x00,0x56,0x6F,0x6C,0x74,0x00,0x44,0x65,0x76,0x6F,0x00,0x44,0x65,0x76,0x6F,0x20,0x43,0x68,0x61,0x72,0x67,0x65,0x00,0x4C,0x2D,0x53,0x74,0x61,0x72,0x00,0x52,0x61,0x6D,0x70,0x61,0x67,0x65,0x00,0x52,0x6D,0x70,0x67,0x20,0x43,0x68,0x61,0x72,0x67,0x65,0x00,0x53,0x70,0x69,0x74,0x66,0x69,0x72,0x65,0x00,0x42,0x6F,0x63,0x65,0x6B,0x00,0x45,0x56,0x41,0x2D,0x38,0x00,0x4D,0x61,0x72,0x6B,0x73,0x2F,0x53,0x6E,0x69,0x70,0x65,0x72,0x00,0x4D,0x61,0x73,0x74,0x69,0x66,0x66,0x00,0x4D,0x6F,0x7A,0x61,0x6D,0x62,0x69,0x71,0x75,0x65,0x00,0x50,0x65,0x61,0x63,0x65,0x6B,0x65,0x65,0x70,0x65,0x72,0x00,0x50,0x32,0x30,0x32,0x30,0x00,0x52,0x45,0x2D,0x34,0x35,0x00,0x54,
+0x72,0x69,0x70,0x6C,0x65,0x54,0x61,0x6B,0x65,0x00,0x57,0x69,0x6E,0x67,0x6D,0x61,0x6E,0x00,0x44,0x65,0x66,0x61,0x75,0x6C,0x74,0x00,0x42,0x75,0x6D,0x70,0x65,0x72,0x20,0x4A,0x75,0x6D,0x70,0x65,0x72,0x00,0x42,0x75,0x74,0x74,0x6F,0x6E,0x20,0x50,0x75,0x6E,0x63,0x68,0x65,0x72,0x00,0x45,0x76,0x6F,0x6C,0x76,0x65,0x64,0x00,0x47,0x72,0x65,0x6E,0x61,0x64,0x69,0x65,0x72,0x00,0x4E,0x69,0x6E,0x6A,0x61,0x00,0x43,0x75,0x73,0x74,0x6F,0x6D,0x00,0x44,0x65,0x66,0x61,0x75,0x6C,0x74,0x00,0x53,0x6F,0x75,0x74,0x68,0x70,0x61,0x77,0x00,0x4C,0x65,0x67,0x61,0x63,0x79,0x00,0x4C,0x65,0x67,0x61,0x63,0x79,0x20,0x53,0x6F,0x75,0x74,0x68,0x70,0x61,0x77,0x00,0x41,0x75,0x74,0x6F,0x6D,0x61,0x74,0x69,0x63,0x00,0x00,0x48,0x6F,0x6C,0x64,0x20,0x42,0x75,0x74,0x74,0x6F,0x6E,0x20,0x74,0x6F,0x20,0x53,0x65,0x74,0x00,0x4C,0x6F,0x62,0x62,0x79,0x00,0x20,0x74,0x6F,0x20,0x41,0x64,0x6A,0x75,0x73,0x74,0x00,0x20,0x74,0x6F,0x20,0x43,0x79,0x63,0x6C,0x65,0x00,0x20,0x74,0x6F,0x20,0x45,0x64,0x69,0x74,0x20,0x43,0x75,0x73,0x74,0x6F,0x6D,0x00,0x20,
+0x74,0x6F,0x20,0x45,0x6E,0x74,0x65,0x72,0x20,0x4D,0x65,0x6E,0x75,0x00,0x20,0x74,0x6F,0x20,0x67,0x6F,0x20,0x42,0x61,0x63,0x6B,0x00,0x20,0x74,0x6F,0x20,0x52,0x65,0x73,0x65,0x74,0x00,0x20,0x74,0x6F,0x20,0x53,0x61,0x76,0x65,0x20,0x26,0x20,0x45,0x78,0x69,0x74,0x00,0x20,0x74,0x6F,0x20,0x53,0x65,0x6C,0x65,0x63,0x74,0x00,0x56,0x65,0x72,0x74,0x69,0x63,0x61,0x6C,0x20,0x53,0x74,0x72,0x65,0x6E,0x67,0x74,0x68,0x00);
+function V_08(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x0;
+        }
+        case 0x1: {
+           return 0x4;
+        }
+    }
+    return inv(0x1);
+}
+function V_010(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x7;
+        }
+        case 0x1: {
+           return 0x13;
+        }
+        case 0x2: {
+           return 0x1C;
+        }
+        case 0x3: {
+           return 0x27;
+        }
+    }
+    return inv(0x1);
+}
+function V_012(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x2F;
+        }
+        case 0x1: {
+           return 0x3A;
+        }
+        case 0x2: {
+           return 0x45;
+        }
+        case 0x3: {
+           return 0x4D;
+        }
+    }
+    return inv(0x1);
+}
+function V_014(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x56;
+        }
+        case 0x1: {
+           return 0x61;
+        }
+        case 0x2: {
+           return 0x71;
+        }
+        case 0x3: {
+           return 0x82;
+        }
+        case 0x4: {
+           return 0x90;
+        }
+        case 0x5: {
+           return 0x9B;
+        }
+        case 0x6: {
+           return 0xA7;
+        }
+        case 0x7: {
+           return 0xB5;
+        }
+        case 0x8: {
+           return 0xC1;
+        }
+    }
+    return inv(0x1);
+}
+function V_016(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0xCE;
+        }
+        case 0x1: {
+           return 0xDC;
+        }
+        case 0x2: {
+           return 0xE9;
+        }
+        case 0x3: {
+           return 0xFA;
+        }
+        case 0x4: {
+           return 0x10A;
+        }
+        case 0x5: {
+           return 0x118;
+        }
+        case 0x6: {
+           return 0x12A;
+        }
+        case 0x7: {
+           return 0x139;
+        }
+        case 0x8: {
+           return 0x147;
+        }
+        case 0x9: {
+           return 0x156;
+        }
+    }
+    return inv(0x1);
+}
+function V_018(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x15F;
+        }
+        case 0x1: {
+           return 0x169;
+        }
+        case 0x2: {
+           return 0x173;
+        }
+    }
+    return inv(0x1);
+}
+function V_020(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x17F;
+        }
+        case 0x1: {
+           return 0x18F;
+        }
+    }
+    return inv(0x1);
+}
+function V_022(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x19F;
+        }
+        case 0x1: {
+           return 0x1A6;
+        }
+        case 0x2: {
+           return 0x1B0;
+        }
+        case 0x3: {
+           return 0x1BA;
+        }
+        case 0x4: {
+           return 0x1BE;
+        }
+        case 0x5: {
+           return 0x1C3;
+        }
+    }
+    return inv(0x1);
+}
+function V_024(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x1CE;
+        }
+        case 0x1: {
+           return 0x1D7;
+        }
+    }
+    return inv(0x1);
+}
+function V_026(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x1DF;
+        }
+        case 0x1: {
+           return 0x1E4;
+        }
+        case 0x2: {
+           return 0x1EA;
+        }
+        case 0x3: {
+           return 0x1EF;
+        }
+    }
+    return inv(0x1);
+}
+function V_028(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x1F6;
+        }
+        case 0x1: {
+           return 0x1F7;
+        }
+        case 0x2: {
+           return 0x1FA;
+        }
+        case 0x3: {
+           return 0x1FD;
+        }
+        case 0x4: {
+           return 0x200;
+        }
+    }
+    return inv(0x1);
+}
+function V_030(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x203;
+        }
+        case 0x1: {
+           return 0x206;
+        }
+        case 0x2: {
+           return 0x209;
+        }
+        case 0x3: {
+           return 0x20C;
+        }
+    }
+    return inv(0x1);
+}
+function V_032(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x20F;
+        }
+        case 0x1: {
+           return 0x212;
+        }
+        case 0x2: {
+           return 0x218;
+        }
+        case 0x3: {
+           return 0x220;
+        }
+        case 0x4: {
+           return 0x223;
+        }
+        case 0x5: {
+           return 0x226;
+        }
+        case 0x6: {
+           return 0x229;
+        }
+        case 0x7: {
+           return 0x22C;
+        }
+        case 0x8: {
+           return 0x22F;
+        }
+        case 0x9: {
+           return 0x232;
+        }
+        case 0xA: {
+           return 0x233;
+        }
+        case 0xB: {
+           return 0x234;
+        }
+        case 0xC: {
+           return 0x235;
+        }
+        case 0xD: {
+           return 0x236;
+        }
+        case 0xE: {
+           return 0x239;
+        }
+        case 0xF: {
+           return 0x23E;
+        }
+        case 0x10: {
+           return 0x243;
+        }
+        case 0x11: {
+           return 0x249;
+        }
+        case 0x12: {
+           return 0x24A;
+        }
+        case 0x13: {
+           return 0x24B;
+        }
+        case 0x14: {
+           return 0x24C;
+        }
+        case 0x15: {
+           return 0x24D;
+        }
+        case 0x16: {
+           return 0x24E;
+        }
+        case 0x17: {
+           return 0x24F;
+        }
+        case 0x18: {
+           return 0x250;
+        }
+        case 0x19: {
+           return 0x251;
+        }
+        case 0x1A: {
+           return 0x252;
+        }
+        case 0x1B: {
+           return 0x253;
+        }
+        case 0x1C: {
+           return 0x259;
+        }
+        case 0x1D: {
+           return 0x25A;
+        }
+        case 0x1E: {
+           return 0x25B;
+        }
+        case 0x1F: {
+           return 0x263;
+        }
+        case 0x20: {
+           return 0x264;
+        }
+        case 0x21: {
+           return 0x265;
+        }
+        case 0x22: {
+           return 0x26D;
+        }
+        case 0x23: {
+           return 0x26E;
+        }
+        case 0x24: {
+           return 0x26F;
+        }
+        case 0x25: {
+           return 0x270;
+        }
+    }
+    return inv(0x1);
+}
+function V_034(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x271;
+        }
+        case 0x1: {
+           return 0x276;
+        }
+        case 0x2: {
+           return 0x27B;
+        }
+        case 0x3: {
+           return 0x280;
+        }
+        case 0x4: {
+           return 0x283;
+        }
+        case 0x5: {
+           return 0x286;
+        }
+        case 0x6: {
+           return 0x289;
+        }
+        case 0x7: {
+           return 0x28C;
+        }
+        case 0x8: {
+           return 0x28F;
+        }
+        case 0x9: {
+           return 0x292;
+        }
+        case 0xA: {
+           return 0x293;
+        }
+        case 0xB: {
+           return 0x294;
+        }
+        case 0xC: {
+           return 0x295;
+        }
+        case 0xD: {
+           return 0x296;
+        }
+        case 0xE: {
+           return 0x299;
+        }
+        case 0xF: {
+           return 0x29E;
+        }
+        case 0x10: {
+           return 0x2A3;
+        }
+        case 0x11: {
+           return 0x2A9;
+        }
+        case 0x12: {
+           return 0x2AB;
+        }
+        case 0x13: {
+           return 0x2AD;
+        }
+        case 0x14: {
+           return 0x2AF;
+        }
+        case 0x15: {
+           return 0x2B1;
+        }
+        case 0x16: {
+           return 0x2B2;
+        }
+        case 0x17: {
+           return 0x2B3;
+        }
+        case 0x18: {
+           return 0x2B4;
+        }
+        case 0x19: {
+           return 0x2B5;
+        }
+        case 0x1A: {
+           return 0x2B6;
+        }
+        case 0x1B: {
+           return 0x2B7;
+        }
+        case 0x1C: {
+           return 0x2BC;
+        }
+        case 0x1D: {
+           return 0x2BD;
+        }
+        case 0x1E: {
+           return 0x2BE;
+        }
+        case 0x1F: {
+           return 0x2BF;
+        }
+        case 0x20: {
+           return 0x2C0;
+        }
+        case 0x21: {
+           return 0x2C1;
+        }
+        case 0x22: {
+           return 0x2C2;
+        }
+        case 0x23: {
+           return 0x2C6;
+        }
+        case 0x24: {
+           return 0x2CA;
+        }
+        case 0x25: {
+           return 0x2CE;
+        }
+    }
+    return inv(0x1);
+}
+function V_036(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x2D2;
+        }
+        case 0x1: {
+           return 0x2D6;
+        }
+        case 0x2: {
+           return 0x2DB;
+        }
+        case 0x3: {
+           return 0x2E4;
+        }
+        case 0x4: {
+           return 0x2E9;
+        }
+        case 0x5: {
+           return 0x2F1;
+        }
+        case 0x6: {
+           return 0x2F8;
+        }
+        case 0x7: {
+           return 0x2FD;
+        }
+        case 0x8: {
+           return 0x303;
+        }
+        case 0x9: {
+           return 0x307;
+        }
+        case 0xA: {
+           return 0x310;
+        }
+    }
+    return inv(0x1);
+}
+function V_038(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x317;
+        }
+        case 0x1: {
+           return 0x31F;
+        }
+    }
+    return inv(0x1);
+}
+function V_040(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x326;
+        }
+        case 0x1: {
+           return 0x330;
+        }
+        case 0x2: {
+           return 0x339;
+        }
+        case 0x3: {
+           return 0x33D;
+        }
+        case 0x4: {
+           return 0x345;
+        }
+        case 0x5: {
+           return 0x34A;
+        }
+        case 0x6: {
+           return 0x354;
+        }
+        case 0x7: {
+           return 0x35F;
+        }
+        case 0x8: {
+           return 0x365;
+        }
+    }
+    return inv(0x1);
+}
+function V_042(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x370;
+        }
+        case 0x1: {
+           return 0x375;
+        }
+        case 0x2: {
+           return 0x37D;
+        }
+        case 0x3: {
+           return 0x386;
+        }
+        case 0x4: {
+           return 0x38B;
+        }
+    }
+    return inv(0x1);
+}
+function V_044(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x38F;
+        }
+        case 0x1: {
+           return 0x394;
+        }
+    }
+    return inv(0x1);
+}
+function V_046(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x39B;
+        }
+        case 0x1: {
+           return 0x3A3;
+        }
+        case 0x2: {
+           return 0x3AD;
+        }
+    }
+    return inv(0x1);
+}
+function V_048(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x3B9;
+        }
+        case 0x1: {
+           return 0x3BC;
+        }
+        case 0x2: {
+           return 0x3C0;
+        }
+        case 0x3: {
+           return 0x3C4;
+        }
+    }
+    return inv(0x1);
+}
+function V_050(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x3CA;
+        }
+        case 0x1: {
+           return 0x3D3;
+        }
+        case 0x2: {
+           return 0x3D9;
+        }
+        case 0x3: {
+           return 0x3E0;
+        }
+        case 0x4: {
+           return 0x3E8;
+        }
+        case 0x5: {
+           return 0x3F3;
+        }
+    }
+    return inv(0x1);
+}
+function V_052(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x3F9;
+        }
+        case 0x1: {
+           return 0x404;
+        }
+        case 0x2: {
+           return 0x40E;
+        }
+        case 0x3: {
+           return 0x415;
+        }
+        case 0x4: {
+           return 0x420;
+        }
+        case 0x5: {
+           return 0x42C;
+        }
+        case 0x6: {
+           return 0x431;
+        }
+    }
+    return inv(0x1);
+}
+function V_054(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x436;
+        }
+        case 0x1: {
+           return 0x43B;
+        }
+        case 0x2: {
+           return 0x447;
+        }
+        case 0x3: {
+           return 0x44E;
+        }
+        case 0x4: {
+           return 0x456;
+        }
+        case 0x5: {
+           return 0x462;
+        }
+    }
+    return inv(0x1);
+}
+function V_056(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x46B;
+        }
+        case 0x1: {
+           return 0x471;
+        }
+        case 0x2: {
+           return 0x477;
+        }
+        case 0x3: {
+           return 0x484;
+        }
+        case 0x4: {
+           return 0x48C;
+        }
+        case 0x5: {
+           return 0x497;
+        }
+        case 0x6: {
+           return 0x4A3;
+        }
+        case 0x7: {
+           return 0x4A9;
+        }
+        case 0x8: {
+           return 0x4AF;
+        }
+        case 0x9: {
+           return 0x4BA;
+        }
+    }
+    return inv(0x1);
+}
+function V_058(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x4C2;
+        }
+        case 0x1: {
+           return 0x4CA;
+        }
+        case 0x2: {
+           return 0x4D8;
+        }
+        case 0x3: {
+           return 0x4E7;
+        }
+        case 0x4: {
+           return 0x4EF;
+        }
+        case 0x5: {
+           return 0x4F9;
+        }
+        case 0x6: {
+           return 0x4FF;
+        }
+    }
+    return inv(0x1);
+}
+function V_060(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x506;
+        }
+        case 0x1: {
+           return 0x50E;
+        }
+        case 0x2: {
+           return 0x517;
+        }
+        case 0x3: {
+           return 0x51E;
+        }
+    }
+    return inv(0x1);
+}
+function V_062(V_09) {
+    switch (V_09) {
+        case 0x0: {
+           return 0x52E;
+        }
+        case 0x1: {
+           return 0x538;
+        }
+        case 0x2: {
+           return 0x539;
+        }
+        case 0x3: {
+           return 0x54C;
+        }
+        case 0x4: {
+           return 0x552;
+        }
+        case 0x5: {
+           return 0x55D;
+        }
+        case 0x6: {
+           return 0x567;
+        }
+        case 0x7: {
+           return 0x577;
+        }
+        case 0x8: {
+           return 0x586;
+        }
+        case 0x9: {
+           return 0x592;
+        }
+        case 0xA: {
+           return 0x59C;
+        }
+        case 0xB: {
+           return 0x5AC;
+        }
+        case 0xC: {
+           return 0x5B7;
+        }
+    }
+    return inv(0x1);
+}
+define V_0315 = 0x0;
+define V_0316 = 0x3;
+define V_0317 = 0x8;
+define V_0318 = FALSE;
+const uint8 V_01272[][] = {
+	{	XB1_LT,	XB1_RT,	XB1_LB,		XB1_RB,	XB1_Y,	XB1_B,	XB1_A,	XB1_RS, XB1_VIEW,	XB1_X,		XB1_LS },	
+	{	XB1_LT,	XB1_RT,	XB1_A,		XB1_RB,	XB1_Y,	XB1_B,	XB1_LB,	XB1_RS,	XB1_VIEW,	XB1_X,		XB1_LS },	
+	{	XB1_LT,	XB1_RT,	XB1_LB,		XB1_RB,	XB1_Y,	XB1_RS,	XB1_A,	XB1_B,	XB1_VIEW,	XB1_X,		XB1_LS },	
+	{	XB1_LT,	XB1_RT,	XB1_A,		XB1_RB,	XB1_Y,	XB1_RS,	XB1_LB,	XB1_B,	XB1_VIEW,	XB1_X,		XB1_LS },	
+	{	XB1_LT,	XB1_RT,	XB1_LB,		XB1_UP,	XB1_Y,	XB1_B,	XB1_A,	XB1_RS,	XB1_VIEW,	XB1_X,		XB1_LS },	
+	{	XB1_LT,	XB1_RT,	XB1_B,		XB1_A,	XB1_Y,	XB1_RB,	XB1_LB,	XB1_RS, XB1_VIEW,	XB1_X,		XB1_LS }	
+};
+const uint8 V_01378[] = { 0x1, 0x3 };
+const int8 V_01379[] = { -1, -1, -1, -1, XB1_RB, XB1_RT, XB1_RS, XB1_LB, XB1_LT, XB1_LS, XB1_UP, XB1_DOWN, XB1_LEFT, XB1_RIGHT, XB1_Y, XB1_B, XB1_A, XB1_X, -1, -1, -1, -1, -1, -1, PS5_TOUCH };
+const uint8 V_01380[] = { OLED_FONT_SMALL_HEIGHT, OLED_FONT_MEDIUM_HEIGHT, OLED_FONT_LARGE_HEIGHT };
+const uint8 V_01381[] = { OLED_FONT_SMALL_WIDTH, OLED_FONT_MEDIUM_WIDTH, OLED_FONT_LARGE_WIDTH };
+const uint8 V_01382[] = { 0xA, 0x8, 0x4 };
+const uint8 V_0922[] = { 0x5, 0x6, 0x5, 0x9 };
+const uint8 V_0821[][] = {
+	{ 0x8, V_0319 },		
+	{ 0x9, V_0320 },	
+	{ 0x0, 0x0 },				
+	{ 0x1, V_0321 }	
+};
+const int8 V_01385[][] = {
+	{ FALSE, TRUE, V_0322}, 
+	{ 0x1, 0x64, V_0323 }, 
+	{ 0x1, 0x64, V_0323 }, 
+	{ FALSE, TRUE, V_0322}, 
+	{ -100, 0x64, V_0323 }, 
+	{ -100, 0x64, V_0323 }, 
+	{ FALSE, TRUE, V_0322 }, 
+	{ 0x0, 0x64, V_0323 }, 
+	{ 0x1, 0x7D, V_0330 } 
+};
+const int8 V_01386[][] = {
+	{ V_0331, V_0332, V_0333 }, 
+	{ V_0331, V_0335, V_0333 },
+	{ 0x1, 0x8, V_0337 }, 
+	{ 0x0, 0x8, V_0337 }, 
+	{ FALSE, TRUE, V_0333 }, 
+	{ 0x0, 0x4, V_0333 }, 
+	{ 0x0, 0x1, V_0333 }, 
+	{ 0x0, 0x19, V_0323 }, 
+	{ 0x0, 0x19, V_0323 }, 
+	{ FALSE, TRUE, V_0322 } 
+};
+const int8 V_01387[][] = {
+	{ FALSE, TRUE, V_0322 }, 
+	{ 0x0, 0x3, V_0346 } 
+};
+const uint16 V_01388[] = { 0x0, 0x5, 0x7, 0xA };
+const uint16 V_01154[] = { 0x0, 0x64, 0x82, 0xA0, 0xB9 };
+const uint16 V_01156[] = { 0x0, 0x32, 0x4B, 0x96, 0xAF };
+const uint16 V_01157[] = { 0x0, 0x64, 0xC8, 0x12C, 0x190 };
+const uint8 V_01392[] = { 0x0, 0x96, 0x82, 0x69, 0x64, 0x5A, 0x2F, 0x27, 0x1E }
+const uint16 V_01393[] = { 0x0, 0xDC, 0x9D, 0x69, 0x64, 0x55, 0x14, 0xE, 0x5 }
+const uint8 V_01394[][] = {
+	{	ANALOG_LY,	ANALOG_LX,	ANALOG_RY,	ANALOG_RX	}, 	
+	{	ANALOG_RY,	ANALOG_RX,	ANALOG_LY, 	ANALOG_LX	}, 	
+	{	ANALOG_LY,	ANALOG_RX,	ANALOG_RY,	ANALOG_LX	}, 	
+	{	ANALOG_RY,	ANALOG_LX,	ANALOG_LY,	ANALOG_RX	}	
+};
+const uint8 V_01395[][] = {
+	{ V_0347, V_0348 },							
+	{ V_0347, V_0348 },							
+	{ V_0351, V_0348 },							
+	{ V_0351, V_0348 },							
+	{ V_0351, V_0348 },							
+	{ V_0351, V_0348 }							
+};
+const uint8 V_01396[][] = {
+	{ V_0347, V_0360 | V_0717 },				
+	{ V_0347, V_0360 | V_0717 },				
+	{ V_0347, V_0360 | V_0717 },				
+	{ V_0347, V_0360 | V_0717 },				
+	{ V_0347, V_0360 | V_0717 },				
+	{ V_0347, V_0360 | V_0717 },				
+	{ V_0347, V_0360 | V_0717 }				
+};
+const uint8 V_01397[][] = {
+	{ V_0351, V_0348 },							
+	{ V_0351, V_0348 },							
+	{ V_0347, V_0348 },							
+	{ V_0351, V_0348 },							
+	{ V_0351, V_0348 },							
+	{ V_0351, V_0348 }							
+};
+const uint8 V_01398[][] = {
+	{ V_0347, V_0360 | V_0717 | V_0718 },	
+	{ V_0347, V_0360 | V_0717 },				
+	{ V_0347, V_0348 },							
+	{ V_0347, V_0360 | V_0717 },				
+	{ V_0347, V_0360 | V_0717 },				
+	{ V_0347, V_0360 | V_0717 },				
+	{ V_0347, V_0360 },							
+	{ V_0347, V_0360 | V_0717 },				
+	{ V_0347, V_0348 },							
+	{ V_0347, V_0360 | V_0717 }				
+};
+const uint8 V_01399[] = {
+	V_0405, V_0406, V_0407, V_0408, V_0409, V_0410, 
+	V_0411, V_0412, V_0413, V_0414, V_0415, V_0416, V_0417,
+	V_0418, V_0419, V_0420, V_0421, V_0422, V_0423,
+	V_0424, V_0425, V_0426, V_0427, V_0428, V_0429, V_0430, V_0431, V_0432, V_0433
+}
+const uint16 V_01275[][] = {
+	{ 0x78, 0x64, 0x64 }, 		
+	{ 0x12C, 0x64, 0x4B }, 		
+	{ 0x23, 0x64, 0x64 }, 		
+	{ 0x0, 0x64, 0x64 }, 		
+	{ 0x14, 0x32, 0x64 }, 		
+	{ 0xF0, 0x64, 0x5D }, 		
+	{ 0x15E, 0x64, 0x64 }, 		
+	{ 0x0, 0x64, 0x4B }, 		
+	{ 0x78, 0x64, 0x4B }, 		
+	{ 0x131, 0x64, 0x32 }		
+}
+const ps5adt _maxAdtData[] = {
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x1B, 0x00, 0x00, 0x0A, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x1B, 0x00, 0x00, 0x0B, 0x00 },	
+	{ 0x25, 0x80, 0x01, 0x05, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x80, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x21, 0x80, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x24, 0x00, 0x00, 0x0D, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x36, 0x00, 0x00, 0x0A, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x24, 0x00, 0x00, 0x07, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x24, 0x00, 0x00, 0x0F, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x36, 0x00, 0x00, 0x0D, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x24, 0x00, 0x00, 0x15, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x24, 0x00, 0x00, 0x12, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x1B, 0x00, 0x00, 0x0C, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x24, 0x00, 0x00, 0x06, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x24, 0x00, 0x00, 0x08, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x2D, 0x00, 0x00, 0x0A, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x3F, 0x00, 0x00, 0x05, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x3F, 0x00, 0x00, 0x06, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x3F, 0x00, 0x00, 0x09, 0x00 },	
+	{ 0x21, 0x80, 0x03, 0x00, 0x00, 0x20, 0x09, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x80, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x80, 0x01, 0x07, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x80, 0x01, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x80, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x80, 0x01, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x08, 0x00 },	
+	{ 0x26, 0x00, 0x03, 0x00, 0x00, 0x00, 0x09, 0x00, 0x00, 0x19, 0x00 },	
+	{ 0x25, 0x80, 0x01, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x80, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 }	
+};
+const ps5adt _highAdtData[] = {
+	{ 0x26, 0xF0, 0x03, 0x00, 0xB0, 0x6D, 0x1B, 0x00, 0x00, 0x0A, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0xB0, 0x6D, 0x1B, 0x00, 0x00, 0x0B, 0x00 },	
+	{ 0x25, 0x18, 0x00, 0x05, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x18, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x21, 0xF8, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0x40, 0x92, 0x24, 0x00, 0x00, 0x0D, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0x60, 0xDB, 0x36, 0x00, 0x00, 0x0A, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0x40, 0x92, 0x24, 0x00, 0x00, 0x07, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0x40, 0x92, 0x24, 0x00, 0x00, 0x0F, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0x60, 0xDB, 0x36, 0x00, 0x00, 0x0D, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0x40, 0x92, 0x24, 0x00, 0x00, 0x15, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0x40, 0x92, 0x24, 0x00, 0x00, 0x12, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0xB0, 0x6D, 0x1B, 0x00, 0x00, 0x0C, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0x40, 0x92, 0x24, 0x00, 0x00, 0x06, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0x40, 0x92, 0x24, 0x00, 0x00, 0x08, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0xD0, 0xB6, 0x2D, 0x00, 0x00, 0x0A, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0xF0, 0xFF, 0x3F, 0x00, 0x00, 0x05, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0xF0, 0xFF, 0x3F, 0x00, 0x00, 0x06, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0xF0, 0xFF, 0x3F, 0x00, 0x00, 0x09, 0x00 },	
+	{ 0x21, 0xF8, 0x03, 0x00, 0x92, 0x24, 0x09, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x18, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x18, 0x00, 0x07, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x18, 0x00, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x18, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x18, 0x00, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x08, 0x00 },	
+	{ 0x26, 0xF0, 0x03, 0x00, 0x90, 0x24, 0x09, 0x00, 0x00, 0x19, 0x00 },	
+	{ 0x25, 0x18, 0x00, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x18, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 }	
+};
+const ps5adt _defaultAdtData[] = {
+	{ 0x26, 0xF8, 0x03, 0x00, 0xB6, 0x6D, 0x1B, 0x00, 0x00, 0x0A, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0xB6, 0x6D, 0x1B, 0x00, 0x00, 0x0B, 0x00 },	
+	{ 0x25, 0x0C, 0x00, 0x05, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x0C, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x21, 0xFC, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0x48, 0x92, 0x24, 0x00, 0x00, 0x0D, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0x6C, 0xDB, 0x36, 0x00, 0x00, 0x0A, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0x48, 0x92, 0x24, 0x00, 0x00, 0x07, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0x48, 0x92, 0x24, 0x00, 0x00, 0x0F, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0x6C, 0xDB, 0x36, 0x00, 0x00, 0x0D, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0x48, 0x92, 0x24, 0x00, 0x00, 0x15, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0x48, 0x92, 0x24, 0x00, 0x00, 0x12, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0xB6, 0x6D, 0x1B, 0x00, 0x00, 0x0C, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0x48, 0x92, 0x24, 0x00, 0x00, 0x06, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0x48, 0x92, 0x24, 0x00, 0x00, 0x08, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0xDA, 0xB6, 0x2D, 0x00, 0x00, 0x0A, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0xFE, 0xFF, 0x3F, 0x00, 0x00, 0x05, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0xFE, 0xFF, 0x3F, 0x00, 0x00, 0x06, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0xFE, 0xFF, 0x3F, 0x00, 0x00, 0x09, 0x00 },	
+	{ 0x21, 0xFC, 0x03, 0x40, 0x92, 0x24, 0x09, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x0C, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x0C, 0x00, 0x07, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x0C, 0x00, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x0C, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x0C, 0x00, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x08, 0x00 },	
+	{ 0x26, 0xF8, 0x03, 0x00, 0x92, 0x24, 0x09, 0x00, 0x00, 0x19, 0x00 },	
+	{ 0x25, 0x0C, 0x00, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 },	
+	{ 0x25, 0x0C, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 }	
+};
+const int16 V_01401[] = {
+	0x60, 0x1D,
+	0xAA5,  0x3B4, 0x614, 0x5D2, 0x591, 
+	0x49A,  0x135,  -75, -224,  0xE0,
+	 0x1A0,  0x2BE,  0x239,  0x116,  0xE0,
+	 0xE0,  0x156,  0x384,  0x290,  0xF9,
+	 0xF9,  0xF9,  0x135,  0x1A0,  0x217,
+	 -149, -149, -149, -1496,
+	 0x29D,  0x29D,  0x33F,  0x33F,  0x29D, 
+	 0x1A1, -804, -869, -852, -746,
+	-699,  0x1EC,  0x223, 0x43E, 0x542,
+	0x43E,  0x264,  0x223,  0x223, 0x43E,
+	 0x2A8,  0x1EC,  0xA4, -934, -957,
+	-1317, -1317, -1317, -1317,
+	0x50, 0x1D,
+	0x960, 0x8FC, 0x8FC, 0x8CA, 0x866, 
+	0x7D0, 0x708, 0x4E2, 0x47E, 0x41A,
+	 0x384,  0x384,  0x384,  0x384,  0x384,
+	 0x384,  0x384,  0x339,  0x307,  0x2BC,
+	 0x2BC,  0x2BC, 0x41A, 0x4B0, 0x514,
+	0x5AA, 0x60E, 0x640, 0x672,
+	-1350,  -950,  -500,   0x140,   0x168, 
+	  0x168,   0xE1,   0xE1,   -90,  -540,
+	  -950, -1000, -1150, -1100,  -875,
+	   0xE1,   0x320,   0x384,  0x3E8,  0x3E8,
+	   0x3B6,     0x0,     0x0,   0x113,   0x140,
+	     0x0,   0x1C2,   0x2D5,   0x258,
+	0x170, 0xA,
+	0x511, 0x4C1, 0x413, 0x318, 0x2FA, 
+	0x2AF, 0x2AF, 0x2AF, 0x2AF, 0x2AF,
+	 0x167,  0x15D,  0x153,  0x151, -665, 
+	-142, -454,  0x13A, -614,  0x31F,
+	0x140, 0x8,
+	0x577, 0x40A, 0x39C, 0x395, 0x342, 
+	 0x147, 0x108, 0x108,
+	 0x0, -199,  0x12B, -299, 0x1A1, 
+	-1200,  0x2BC, 0x2BC,
+	0x140, 0x8,
+	0x577, 0x40A, 0x39C, 0x395, 0x342, 
+	 0x147, 0x108, 0x108,
+	 0x0, -199,  0x12B, -299, 0x1A1, 
+	-1200,  0x2BC, 0x2BC,
+	0x40, 0x1F,
+	0x779, 0x779, 0x75C, 0x702, 0x69E, 
+	0x66C, 0x410,  0x235,  0x16D,  0x16D,
+	 0x1AC,  0x1AC,  0x148,  0x148,  0x148,
+	 0x129,  0x129,  0x129,  0x129,  0x15D,
+	 0x15D,  0x15D,  0x147,  0x147,  0x116,
+	 0x116,  0x117,  0x99,  0x99,  0x99,
+	 0x99,
+	 -464, -464, -464, -454, -434, 
+	 -424, -412, -358, -358, -358,
+	 -358, -358, -458, -458, 0x401,
+	 0x4F3,  0x499, 0x453, 0x359,  0x273,
+	 -542, -542, -458, -458, -458,
+	 -458, -458, -458, -458, -296,
+	 -296
+};
+const int16 V_01402[] = {
+	0x60, 0x1D,
+	0x1612, 0xC27, 0xFDF, 0xFE9, 0xFF3, 
+	0xE50, 0x72E,  -345, -952,  0x23E,
+	0x833, 0xA52, 0x918, 0x605,  0x1E4,
+	 0x2AD, 0x796, 0xC7E, 0xA72, 0x624,
+	0x632, 0x613, 0x720, 0x82E, 0x93B,
+	 -151, -151, -151, -151,
+	 0x3C7,  0x3C7, 0x6CD, 0x59A, 0x43F, 
+	 0xF7, -1872, -1994, -1985, -1417,
+	-634,  0x107, 0x5F8, 0x8FC, 0xA19,
+	0x926, 0x6B5, 0x443, 0x5BD, 0x8ED,
+	0x709,  0x3A8,   0x48, -793, -1658,
+	-2236, -2235, -2236, -2235,
+	0x50, 0x1D,
+    0x1518, 0x14B4, 0x14B4, 0x1450, 0x13EC, 
+    0x12C0, 0x1130, 0xCE4, 0xC80, 0xBB8,
+    0x9C4, 0x9C4, 0x9C4, 0x9C4, 0x9C4,
+    0x9C4, 0x9C4, 0x8FC, 0x898, 0x76C,
+    0x76C, 0x76C, 0xA8C, 0xC1C, 0xCE4,
+    0xE10, 0xED8, 0xF3C, 0xFA0,
+    -3100, -2100, -1100, 0x2BC, 0x320, 
+    0x320, 0x1F4, 0x1F4, -200, -1200,
+    -2100, -2200, -2500, -2400, -1900,
+    0x1F4, 0x708, 0x7D0, 0x898, 0x898,
+    0x834, 0x0, 0x0, 0x258, 0x2BC,
+    0x0, 0x3E8, 0x640, 0x514,
+	0x170, 0xA,
+	0xAA3, 0xA58, 0x9F1, 0x95F, 0x8FB, 
+	0x8FB, 0x8FB, 0x8FB, 0x8FB, 0x8FB,
+	 0x1F3,  0x214,  0x208,  0x1F3, -701, 
+	-701, 0x3E8,  0x12B, -1001,  0x31F,
+	0x140, 0x8,
+	0xAEF, 0xDAB, 0xB53, 0xAEF, 0x7CF, 
+	0x6A3, 0x9C4, 0x9C4,
+	0x0, 0xC7,  0x1F3, -401,  0x190, 
+	-1800, 0x2BC, 0x2BC,
+	0x140, 0x8,
+	0xAEF, 0xDAB, 0xB53, 0xAEF, 0x7CF, 
+	0x6A3, 0x9C4, 0x9C4,
+	0x0, 0xC7,  0x1F3, -401,  0x190, 
+	-1800, 0x2BC, 0x2BC, 
+	0x40, 0x1F,
+	0x134A, 0x12CF, 0x1142, 0x10A7, 0x1018, 
+	0xFB0, 0xC0F, 0x9E2, 0x959, 0x7E9,
+	0x527, 0x7DA, 0x6B2, 0x63A, 0x678,
+	0x678, 0x5FE, 0x6B6, 0x6B5, 0x6C5,
+	0x802, 0x81D, 0x887, 0x66F, 0x4AF,
+	 0x37E,  0x2B1,  0x188,  0x64,  0x64,
+	 0x64,
+	-1165, -1170, -1175, -1149, -1154, 
+	 -900,  -752, -1002, -1005, -1914,
+	-1975, -2492, -2553,  0x703,  0xF5C,
+	 0xF5E,  0xEE6,  0xE8A,  0xC06,   0x266,
+	-1811, -1815, -1818, -1816, -1753,
+	-1752, -1754, -1755, -1214, -1136,
+	-1136
+};
+const int16 V_01403[] = {
+	0x58, 0x1D,
+	0x1387, 0x12BF, 0x11F7, 0x112F, 0x112F, 
+	0x112F, 0x111E, 0x1134, 0xF9F, 0xF3B,
+	0xED7, 0xE0F, 0xE0F, 0xB38, 0xA9C,
+	0xA81, 0xA78, 0xA33, 0xA2D, 0xA27,
+	0xA07, 0x9EB, 0x9AD, 0x9C4, 0x9C4,
+	0x960, 0x961, 0x95F, 0x961,
+    0x0,    0x0,    0x0,    0x0,    0x0, 
+ 	-101, -200, -401, -600, -831,
+ 	-900, -731, -531, -392, -200,
+  	0x64,  0x12B,  0x1F3,  0x1F3,  0x2C4,
+  	0x31F,  0x328,  0x31F,  0x260,  0x1F3,
+  	0x12B,  0xC7,  0x64,    0x0,
+	0x38, 0x1C,
+	0x189B, 0x1323, 0x12EB, 0x13FB, 0x1570, 
+	0x157B, 0x157B, 0x157B, 0x163E, 0x1469,
+	0xEFE, 0xE8B, 0xE1C, 0xDDE, 0xDEA,
+	0xBAE, 0xBB3, 0xBB7, 0x7CF, 0x7CF,
+	0x7CF, 0x7CF, 0x7CF, 0x6A3, 0x6A3,
+	0x6A3,  0x31F,  0x31F,
+	 0x2C1,  0x30D,  0x3A1, 0x469, 0x4B5, 
+	0x518, 0x502, 0x5C7, 0x5BF, -2658,
+	-3466, -3574, -3292, -2876, -2611,
+	0x407, 0xDE5, 0xC71,  0x392, -2000,
+	-3115, -2943, -2800, -1729,  -743,
+	 0x202, 0x707, 0x898,
+	0x1D0, 0x7,
+	0xDAB, 0xC7F, 0xBB7, 0x7C4, 0x7C4, 
+	0x7C4, 0x7C4,
+	   0x0,    0x0, 0x6B3, -1428, -1482, 
+	-1947,   0x0,
+	0x30, 0x1B,
+	0x1323, 0x14B3, 0x13EB, 0x16A7, 0x1BBD, 
+	0x1378, 0x170D, 0x1801, 0x19D7, 0x1116,
+	0x125F, 0x1256, 0x1189, 0x113E, 0x113B,
+	0x113F, 0xBBD, 0x5CC, 0x5BC, 0x558,
+	0x7CF, 0x7CF, 0x702, 0x702, 0x6E8,
+	 0xBD, -1411,
+	 -401,    0x27,   0xC8,  -672,  -823, 
+	-1464, -2430, -2781, 0x80,  0x4D1,
+	 0xD31,  0xCB3,  0x851,  -905,  -1873,
+	 -2345, -4559, -4522, -4380,  0x90D,
+	 0x10D1,  0x108C,  0x10C9,  0xF4A,  0xCEC,
+	 -4083, -5888,
+	0x48, 0x1B,
+	0x1387, 0x1323, 0x1323, 0x1323, 0x12BF, 
+	0x12BF, 0x125B, 0x11F7, 0x1193, 0x1193,
+	0x1067, 0x95F, 0x514, 0xA8B, 0xA8B,
+	0xA8B,  0x2BC,  0x31F, 0x8FC, 0x8FB,
+	 0x31F, 0x3E8, 0x3E8, 0x9C4, 0x9C3,
+	0x9C3, 0x9C3,
+	-1001,  -600,  -401,  -800,  -600, 
+	 -600, -1200,  -600,  -500,  -401,
+	 -200,  0xAEF,  0xCE3,  0x9C4,  0x5DB,
+	-1001, -2500, -2201,  -200,  0x5DB,
+	 0x8FB,  0x76C,  0x640,   0x190,  -600,
+	    0x0,     0x0,
+	0x40, 0x23,
+	0x157C, 0x1518, 0x1388, 0x1324, 0x12C0, 
+	0x1194, 0x1194, 0x1194, 0x1194, 0x1194,
+	0x1194, 0x1194, 0x1194, 0x1194, 0x1194,
+	0x1194, 0x1194, 0x1194, 0x1194, 0x1194,
+	0xFA0, 0xDAC, 0xDAC, 0xDAC, 0xDAC,
+	0xDAC, 0xDAC, 0xDAC, 0xDAC, 0xDAC,
+	0xDAC, 0xDAC, 0xDAC, 0xDAC, 0xDAC,
+	0x20D, 0x21C, 0x307, 0x334, 0x3AC, 
+	0x40B, 0x55F, 0x5A5, 0x631, 0x591,
+	0x55F, 0x4D8, 0x465, 0x433, -3420,
+	-3500, -1700, -900, -800, -700,
+	-665, -675, -640, -625, 0x226,
+	0x672, 0x6D6, 0x73A, 0x79E, 0x802,
+	-1550, -1450, -1350, 0x4E2, 0x4E2,
+	0x70, 0xF,
+	0x1387, 0x12BF, 0x11F7, 0x112F, 0x112F, 
+	0x112F, 0x11F7, 0x11F7, 0x11F7, 0x11F7,
+	0x112F, 0x112F, 0x112F, 0x112F, 0x112F,
+    0x0,    0x0,    0x0,    0x0,    0x0, 
+    0x0,    0x0,    0x0,    0x0,    0x0,
+ 	-631, -531, -531, -392, -200
+};
+const int16 V_01404[] = {
+	0x58, 0x1D,
+    0x991, 0x923, 0x851, 0x7E3, 0x7E3, 
+    0x7E3, 0x7DA, 0x7E6, 0x621, 0x5E0,
+    0x53B, 0x531, 0x531, 0x4CB, 0x4C8,
+    0x4B9, 0x4B4, 0x48E, 0x477, 0x487,
+    0x476, 0x45C, 0x44E, 0x451, 0x451,
+    0x427, 0x425, 0x423, 0x41B,
+    0x0, 0x0, 0x0, 0x0, 0x0, 
+    -57, -111, -222, -331, -458,
+    -496, -403, -293, -217, -111,
+    0x37, 0xA4, 0x112, 0x112, 0x185,
+    0x1B7, 0x1BC, 0x1B7, 0x14E, 0x112,
+    0xA4, 0x6D, 0x37, 0x0,
+	0x38, 0x1C,
+    0xD24, 0xA22, 0xA04, 0xA99, 0xB02, 
+    0xB08, 0xB08, 0xB08, 0xB74, 0xA0E,
+    0x777, 0x738, 0x697, 0x675, 0x67B,
+    0x3C5, 0x3B3, 0x397, 0x336, 0x336,
+    0x313, 0x313, 0x313, 0x1F2, 0x1F2,
+    0x1F2, 0x183, 0x183,
+    0x1E8, 0x212, 0x263, 0x2D1, 0x2FB, 
+    0x331, 0x325, 0x2C9, 0xF9, -1643,
+    -1557, -1547, -1434, -1283, -847,
+    0x697, 0x75D, 0x766, 0x341, -1101,
+    -1614, -1520, -1441, -952, -410,
+    0x11B, 0x3DD, 0x456,
+	0x1D0, 0x7,
+	0x784, 0x423, 0x225, 0x1ED, 0x1ED, 
+	0x1ED, 0x1ED,
+	   0x0,    0x0, 0x3AF, -786, -816, 
+	-872,   0x0,
+	0x30, 0x1B,
+	0xA87, 0xB63, 0xAF5, 0xC76, 0xF42, 
+	0xAB5, 0xCAD, 0xD33, 0xE37, 0x966,
+	0xA1B, 0xA16, 0xA08, 0xA08, 0x8B3,
+	0x4CD, 0x2F1, 0x283, 0x27A, 0x2AC,
+	0x2AC, 0x2AC, 0x2B9, 0x2B9, 0x221,
+	0x5F, -705,
+	-200, 0x14, 0x64, -336, -411, 
+	-733, -1216, -1390, 0x40, 0x269,
+	0x56D, 0x4CA, 0x3C5, -1252, -1536,
+	-1423, -1947, -1986, -309, 0xAD6,
+	0xA6C, 0x91A, 0x823, 0x41D, 0x1C6,
+	-3846, -3838,
+	0x48, 0x1B,
+	0x92D, 0x8F6, 0x8F6, 0x8F6, 0x8BF, 
+	0x8BF, 0x888, 0x851, 0x81A, 0x81A,
+	0x6AD, 0x333, 0x27B, 0x27A, 0x27A,
+	0x27A, 0x181, 0x1B7, 0x1D1, 0x1D0,
+	0x1B7, 0x1C2, 0x1C2, 0x1DB, 0x1DA,
+	0x1DA, 0x1DA,
+	-552, -331, -222, -441, -33, 
+	-367, -660, -414, -275, -221,
+	-110, 0x4A5, 0x586, 0x497, 0x33D,
+	-552, -2350, -912, -110, 0x379,
+	0x428, 0x36B, 0x35A, 0xDC, -331,
+	0x0, 0x0,
+	0x40, 0x23,
+	0xC22, 0xB76, 0xB2E, 0xAE6, 0xA3A, 
+	0xA0C, 0x97C, 0x918, 0x8D0, 0x886,
+	0x822, 0x7AE, 0x74A, 0x5D6, 0x4C5,
+	0x3C7, 0x2DE, 0x36F, 0x3B6, 0x3FE,
+	0x41A, 0x486, 0x4BC, 0x503, 0x503,
+	0x54D, 0x42B, 0x42B, 0x42B, 0x42B,
+	0x3E4, 0x39A, 0x352, 0x352, 0x352,
+	0x12C, 0x135, 0x1BB, 0x1D5, 0x21A, 
+	0x250, 0x2AF, 0x2D6, 0x328, 0x2CB,
+	0x2AF, 0x262, 0x21E, 0x13A, -1456,
+	-1333, -1279, -1317, -1276, -1094,
+	-481, -486, -466, -458, -458,
+	-458, -458, -458, -458, -458,
+	-887, -829, -772, 0x267, 0x267,
+	0x70, 0xF,
+    0x991, 0x923, 0x851, 0x7E3, 0x7E3, 
+    0x8AB, 0x7E3, 0x7E3, 0x7E3, 0x7E3,
+    0x7E3, 0x7E3, 0x7E3, 0x7E3, 0x7E3,
+    0x0, 0x0, 0x0, 0x0, 0x0, 
+    0x0, 0x0, 0x0, 0x0, 0x0,
+    -496, -403, -293, -217, -111
+};
+const int16 V_01405[] = {
+	0x48, 0x30,
+	0x10AC, 0xDE5, 0xDE5, 0xE4A, 0xF15, 
+	0xFD6, 0xFDD, 0x104C, 0x109E, 0x1020,
+	0xEE3, 0xED9, 0xDBF, 0xD0F, 0xD33,
+	0xDAB, 0xCE3, 0xC7F, 0xBB7, 0xA27,
+	0x8FC, 0xD47, 0xE0F, 0xD47, 0xC7F,
+	0xBB7, 0xBB7, 0xED7, 0xE0F, 0xD47,
+	0xB53, 0xB53, 0x9C4, 0x95F, 0xAEF,
+	0xA27, 0xB53, 0xAEF, 0xA27, 0xAEF,
+	0xAEF, 0xA27, 0xB53, 0xC1B, 0xC7F,
+	0xB53, 0xB53, 0xAEF,
+	 0x1F8,  0x17A,  0xC7,  -40, -101, 
+	 0x12B, -200, -200,  0x31F,  0x384,
+	0x44B, 0x577, 0x5DB, 0x63F, 0x7CF,
+	0x76B, 0x897, 0x897, 0x833, 0x833,
+	0x833, 0x7CF, 0x677, -500, -900,
+	-1100, -1301, -1500, -1800, -1901,
+	-1901, -1901, -1901, -1700, -1601,
+	-1500, -1400, -101, -1200,    0x0,
+	 0xC7,  -800,  -500, 0x44B,  0x1F3,
+	0x577, 0xA27, 0x898,
+    0x58, 0x1E,
+	0x1067, 0x112F, 0x10CB, 0xF9F, 0xE73, 
+	0xE73, 0xE73, 0xE73, 0xE73, 0xE73,
+	0xED7, 0xED7, 0xF9F, 0x1003, 0x1003,
+	0x1067, 0x1067, 0x1067, 0x1067, 0x1067,
+	0x1003, 0x1003, 0x1003, 0x1003, 0x1003,
+	0xDAB, 0xDAB, 0xE0F, 0xD47, 0x95F,
+	0x5DB, 0x3E7, 0xA8B, 0x5DB, 0x44B, 
+	-1200, -1100,  0x64,  0x190,  0x1F3,
+	 -648, -1301,  0x257,    0x0, -1601,
+	  0xC7,  -500,  -900, -1257, -1600,
+	 -501,  -1300, -1400,  0x1F3,  0x514,
+	 -701, -1200,  0x190, -200, -1700,
+	0xC0, 0x28,
+	0xBBE, 0xAA1, 0xA21, 0xA21, 0xA3B, 
+	0x9D9, 0x7CD, 0x7DB, 0x7CB, 0x7D8,
+	0x7CC, 0x7D8, 0x76C, 0x737, 0x6FA,
+	0x6FA, 0x6F1, 0x6FA, 0x6F1, 0x707,
+	0x6A3, 0x6FA, 0x702, 0x703, 0x703,
+	0x837, 0x830, 0x831, 0x8FB, 0x898,
+	0x8FB, 0x8FB, 0x833, 0x7CF, 0x833,
+	0x898, 0x898, 0x898, 0x76C, 0x898,
+	-1228, 0x69B, 0x6BD, -300, -1116, 
+	-1472, -1489, -1472, -1494, -1409,
+	  0xC7,  0x3D3,  0x3E4,  0x3D6,  0x3E8,
+	 0x3ED, 0x4BA, 0x456, 0x3F2,   0x12B,
+	  0xC7,  0x64,    0x0, -101,  -200,
+	  0x35B,  0x35A,  0x2C2,  0x2C3,   0x2C3,
+	  0x12B,  0xC7,    0x0, -300,  -500,
+	 -300,  0x64,  0x12B,  0x1F3,   0x383,
+	0x68, 0x32,
+	0x10D1, 0x109F, 0x1073, 0x1070, 0xCF9, 
+	0xCE3, 0xA6A,  0x2A6,  0xC8,  0xC8,
+	 0xC8,  0x30D, 0x924, 0x92D, 0x935,
+	0x93E, 0x946, 0x8EB, 0x8D5, 0x8FB,
+	0x833, 0x7CF, 0x76C, 0x76C, 0x7CF,
+	0x7CF, 0x833, 0x898, 0x8DD, 0x8DD,
+	0x8DD, 0x8E5, 0x8E7, 0x8E9, 0x8EB,
+	0x8ED, 0x8D1, 0x8B4, 0x898, 0x833,
+	0x833, 0x833, 0x94F, 0x957, 0x95F,
+	0x95F, 0x95F, 0x95F, 0x95F, 0x95F,
+	0x3E8, 0x41A, 0x44C, 0x47D, 0x4AF, 
+	 -389,  -752, -1495, -1484, -1503,
+	 -730,  0x43B,  0x700,  0x608,  0x605,
+	 0x4A9,  0x4A9,  0x4A9,  0x4AC,  0x4C2,
+	  0x3DC,   0x64,  -300,  -701, -1001,
+	-1200, -1200, -1100, -1001,  -900,
+	    0x0,  -889,  -900,  -889,     0x0,
+	  0x1F3,  0x44B,  0x514,  0x577,  0x44B,
+	    0x0,   0x2C1,   0x2F0,   0x31F,   0x383,
+	 -500, -1967, -1417, -1984, -2100,
+	0x40, 0x30,
+	0x11F3, 0x113D, 0x10D9, 0x1080, 0x1097, 
+	0x116B, 0x11D7, 0x1251, 0x12AB, 0x1221,
+	0x1060, 0xF29, 0xE57, 0xD8F, 0xC63,
+	0xB9B, 0xB21, 0xB17, 0xAEF, 0xA63,
+	0x97E, 0x987, 0x937, 0x923, 0x90F,
+	0x8FB, 0x8FB, 0x8E7, 0x8D3, 0x8BF,
+	0x8F1, 0x8F1, 0x8CA, 0x8BF, 0x8E7,
+	0x937, 0x955, 0x94B, 0x937, 0x94B,
+	0x9AF, 0x99B, 0x9B9, 0x969, 0x973,
+	0x9B9, 0x9B9, 0x9AF,
+	 0x1F8,  0x17A,  0xC7,  -40, -101, 
+	 0x12B, -200, -200,  0x31F,  0x384,
+	0x9C3, 0xC7F, 0xDAB, 0xD47, 0xCE3,
+	0xC7F, 0xB53, 0xA27, 0x9C3, 0x8FB,
+	0x833, 0x7CF, 0x677, -500, -1400,
+	-2100, -2201, -2300, -2400, -2501,
+	-1901, -1901, -1901, -1700, -1601,
+	-1500, -1400, -101, -1200,    0x0,
+	 -327,  -800,  -500, -500,  -500,
+	-500, -500, -500,
+	0x98, 0x28,
+	0xCEB, 0xBB1, 0xB24, 0xB24, 0xB41, 
+	0xAD5, 0x895, 0x8A4, 0x893, 0x8A1,
+	0x894, 0x8A1, 0x82A, 0x7F0, 0x7AD,
+	0x7AD, 0x7A3, 0x7AD, 0x7A3, 0x7BB,
+	0x74D, 0x7AD, 0x7B5, 0x7B7, 0x7B7,
+	0x909, 0x902, 0x903, 0x9E1, 0x974,
+	0x9E1, 0x9E1, 0x905, 0x897, 0x905,
+	0x974, 0x974, 0x974, 0x82A, 0x974,
+	-1228, 0x69B, 0x6BD, -300, -1116, 
+	-1472, -1489, -1472, -1494, -1409,
+	  0xC7,  0x3D3,  0x3E4,  0x3D6,  0x3E8,
+	 0x3ED, 0x4BA, 0x456, 0x3F2,   0x12B,
+	  0xC7,  0x64,    0x0, -101,  -200,
+	  0x35B,  0x35A,  0x2C2,  0x2C3,   0x2C3,
+	  0x12B,  0xC7,    0x0, -300,  -500,
+	 -300,  0x64,  0x12B,  0x1F3,   0x383
+};
+const int16 V_01406[] = {
+	0x48, 0x30,
+	0x70E, 0x688, 0x624, 0x5F0, 0x5EE, 
+	0x5ED, 0x5E6, 0x5D5, 0x5C9, 0x5BF,
+	0x5B6, 0x5B2, 0x5A5, 0x4AE, 0x4A4,
+	0x415, 0x3FD, 0x392, 0x38E, 0x386,
+	0x285, 0x285, 0x285, 0x285, 0x285,
+	0x2D6, 0x2D6, 0x34D, 0x38E, 0x38E,
+	0x3C3, 0x3C3, 0x3D0, 0x3A0, 0x394,
+	0x39A, 0x3C3, 0x330, 0x2D2, 0x2CC,
+	0x2E0, 0x2D2, 0x2C9, 0x2C3, 0x2C0,
+	0x2FB, 0x2FB, 0x2CC,
+	0xA9, 0x2E6, 0xEA, -312, -244, 
+	0xC6, -234, -234, 0x19D, 0x1D1,
+	0x238, 0x2D3, 0x307, 0x33A, 0x3A5,
+	0x3D5, 0x40A, 0x40A, 0x43D, 0x43D,
+	0x43D, 0x409, 0x3BB, 0x103, -466,
+	-569, -674, -676, -731, -784,
+	-884, -884, -884, -779, -728,
+	-776, -725, -754, -721, 0x0,
+	0x66, -615, -459, 0x238, 0x102,
+	0x2D3, 0x4DB, 0x40D,
+    0x58, 0x1E,
+	0x847, 0x83D, 0x810, 0x707, 0x662, 
+	0x662, 0x662, 0x5FE, 0x5FE, 0x5FE,
+	0x636, 0x636, 0x671, 0x73E, 0x73E,
+	0x711, 0x711, 0x711, 0x711, 0x711,
+	0x6DA, 0x6DA, 0x6DA, 0x6DA, 0x6DA,
+	0x62B, 0x5F4, 0x5ED, 0x559, 0x3FB,
+	0x2D4, 0x351, 0x374, 0x37E, -534, 
+    -1321, -1306, 0x163, 0x208, 0x2A2,
+    -456, -816, 0x211, 0x0, -880,
+    0x6D, -275, -496, -691, -880,
+    -276, -715, -770, 0x112, 0x2CB,
+    -386, -660, 0xDC, -111, -935,
+	0xC0, 0x28,
+	0x355, 0x31D, 0x272, 0x1F4, 0x1D4, 
+	0x228, 0x1F1, 0x1E2, 0x1BF, 0x1B2,
+	0x18F, 0x18E, 0x18D, 0xF6, 0x11A,
+	0x11A, 0xB1, 0xAC, 0xAB, 0xA9,
+	0x86, 0x90, 0x9B, 0xA6, 0xB1,
+	0xBD, 0xC5, 0xD9, 0xEA, 0xFE,
+	0x12A, 0x13B, 0x151, 0x15E, 0x162,
+	0x131, 0x136, 0x13B, 0x1BD, 0x19A,
+	-776, 0x33E, 0x351, -266, -715, 
+	-610, -620, -610, -622, -575,
+	0x135, 0x152, 0x1C0, 0x21C, 0x226,
+	0x229, 0x235, 0x262, 0x22B, 0x16C,
+	0x135, 0x19, 0x7F, -55, -110,
+	0x2A0, 0x2A0, 0x24C, 0x24D, 0x24D,
+	0x108, 0xD1, 0x0, -166, -276,
+	-166, 0x37, 0xA4, 0x112, 0x252,
+	0x68, 0x32,
+	0x6E8, 0x6CC, 0x588, 0x586, 0x4CB, 
+	0x4BE, 0x42A, 0x111, 0x6E, 0x6E,
+	0x6E, 0x82, 0xBB, 0xC0, 0xC4,
+	0xC9, 0xCD, 0xD8, 0xF3, 0x1A9,
+	0x162, 0x167, 0x167, 0x1CB, 0x1F3,
+	0x1AD, 0x1C6, 0x1AB, 0x1AB, 0x1DD,
+	0x1AB, 0x1B0, 0x1BB, 0x1C8, 0x1D4,
+	0x1CB, 0x1B9, 0x1A9, 0x19A, 0x1C6,
+	0x22A, 0x22A, 0x1FE, 0x203, 0x207,
+	0x207, 0x207, 0x207, 0x207, 0x207,
+	0x226, 0x242, 0x1F9, 0x214, 0x22F, 
+	-314, -414, -822, -816, -826,
+	-501, 0x253, 0x2AD, 0x2ED, 0x34F,
+	0x290, 0x22C, 0x1C8, 0x165, 0x172,
+	0xF3, -55, -565, -713, -851,
+	-860, -788, -685, -651, -595,
+	0x0, -589, -595, -589, 0x0,
+	0x112, 0x25C, 0x2CB, 0x301, 0x25C,
+	0x0, 0x183, 0x19D, 0x1B7, 0x1EE,
+	-276, -1083, -780, -1092, -1156,
+	0x48, 0x30,
+	0x7D6, 0x7B4, 0x750, 0x6B8, 0x6B6, 
+	0x6E7, 0x672, 0x639, 0x62D, 0x623,
+	0x61A, 0x616, 0x609, 0x63E, 0x5D0,
+	0x541, 0x4C5, 0x45A, 0x3F2, 0x386,
+	0x285, 0x285, 0x285, 0x285, 0x285,
+	0x2D6, 0x2D6, 0x34D, 0x38E, 0x38E,
+	0x3C3, 0x3C3, 0x3D0, 0x3A0, 0x394,
+	0x39A, 0x3C3, 0x330, 0x2D2, 0x2CC,
+	0x2E0, 0x2D2, 0x2C9, 0x2C3, 0x2C0,
+	0x2FB, 0x2FB, 0x2CC,
+	0xA9, 0x2E6, 0xEA, -312, -244, 
+	0xC6, -234, -234, 0x265, 0x299,
+	0x300, 0x39B, 0x3CF, 0x402, 0x46D,
+	0x49D, 0x4D2, 0x50E, 0x505, 0x4A1,
+	0x4A1, 0x409, 0x3BB, 0x103, -466,
+	-569, -674, -676, -731, -784,
+	-884, -884, -884, -779, -728,
+	-776, -725, -754, -721, 0x0,
+	0x66, -615, -459, 0x238, 0x102,
+	0x2D3, 0x4DB, 0x40D,
+	0x98, 0x28,
+	0x3AA, 0x36D, 0x2B1, 0x226, 0x203, 
+	0x25F, 0x223, 0x212, 0x1EC, 0x1DD,
+	0x1B7, 0x1B6, 0x1B5, 0x10F, 0x136,
+	0x136, 0xC3, 0xBD, 0xBC, 0xBA,
+	0x93, 0x9E, 0xAA, 0xB7, 0xC3,
+	0xD0, 0xD9, 0xEF, 0x101, 0x117,
+	0x148, 0x15A, 0x173, 0x181, 0x185,
+	0x150, 0x155, 0x15A, 0x1EA, 0x1C3,
+	-776, 0x33E, 0x351, -266, -715, 
+	-610, -620, -610, -622, -575,
+	0x135, 0x152, 0x1C0, 0x21C, 0x226,
+	0x229, 0x235, 0x262, 0x22B, 0x16C,
+	0x135, 0x19, 0x7F, -55, -110,
+	0x2A0, 0x2A0, 0x24C, 0x24D, 0x24D,
+	0x108, 0xD1, 0x0, -166, -276,
+	-166, 0x37, 0xA4, 0x112, 0x252
+};
+const int16 V_01407[] = {
+	0x0, 0x0, 0x0,
+	0xF0, 0x9,
+	0x16DA, 0x1356, 0x12F2, 0x125C, 0x1130,
+	0x1004, 0x1004, 0x1068, 0x1068,
+	-1200, -1000, -700, -250, 0x6F4,
+	0x41A, -700, -1700, -1900
+};
+const int16 V_01408[] = {
+	0x0, 0x0, 0x0,
+	0xF0, 0x9,
+	0x834, 0x7D0, 0x76C, 0x708, 0x708,
+	0x76C, 0x76C, 0x76C, 0x76C,
+	-600, -500, -400, -250, 0x12C,
+	0x190, 0xC8, -200, -300
+};
+const uint16 V_01409[] = {
+	0x0,		
+	0x3C,		
+	0x78,	
+	0x8E,	
+	0xA0,	
+	0xB2		
+};
+const uint16 V_01410[] = {
+	0x0,		
+	0x13E,	
+	0x3C,		
+	0xF6,	
+	0x76,	
+	0x86,	
+	0xBE		
+};
+const uint16 V_01411[] = {
+	0x0,		
+	0x158,	
+	0x62,		
+	0xA0,	
+	0x1BA,	
+	0xF2		
+};
+const uint16 V_01412[] = {
+	0x0,		
+	0x0, 		
+	0x0, 		
+	0x0,		
+	0x0, 		
+	0x0,		
+	0x0,		
+	0x3,		
+	0x0,		
+	0x0		
+};
+enum {
+	V_0434 = 0x2, V_0435, V_0436, V_0437, V_0438, V_0439,
+	V_0440 = 0x0, V_0441, V_0442, V_0443,
+	V_0444 = 0x0, V_0445, V_0446, V_0447,
+	V_0448 = 0x0, V_0449, V_0450, V_0451, V_0452, V_0453, V_0454, V_0455, V_0456, V_0457, V_0458, V_0459,
+	V_0460 = 0x0, V_0461, V_0462, V_0463, V_0464, V_0465, V_0466, V_0467, V_0468, V_0469, V_0470, V_0471,
+	V_0331 = 0x0, V_0473, V_0474, V_0475, V_0476, V_0477, V_0332,
+	V_0479 = 0x0, V_0480, V_0481,
+	V_0482 = 0x0, V_0483, V_0484, V_0485, V_0486, V_0487, V_0488, V_0489, V_0490, V_0491,
+	V_0492 = 0x0, V_0493, V_0494, V_0495,
+	V_0496 = 0x0, V_0497, V_0498, V_0499, V_0500, V_0501,
+	V_0502 = -3, V_0503 = -2, V_0504 = -1, V_0505 = 0x2, V_0506 = 0x5,
+	V_0507 = 0x0, V_0508, V_0509,
+	V_0510 = 0x0, V_0511, V_0512, V_0513, V_0514, V_0515, V_0516, V_0517, V_0518 = V_0517 + 0x2,
+	V_0519 = 0x0, V_0520, V_0521, V_0522, V_0523, V_0524, V_0525, V_0526, V_0527, V_0528,
+	V_0529 = 0x0, V_0530, V_0531 = V_0530 + 0x2,
+	V_0532 = 0x5, V_0533, V_0534 = 0xB, V_0535 = 0xF,
+	V_0536 = 0x0, V_0537,
+	V_0319 = 0x0, V_0539, V_0540, V_0541, V_0542, V_0543, V_0544, V_0545, V_0546,
+	V_0320, V_0548, V_0549, V_0550, V_0551, V_0552, V_0553, V_0554, V_0555, V_0556,
+	V_0321, V_0558,
+	V_0559,
+	V_0560, V_0561 = V_0560 + 0x2,
+	V_0562 = V_0561 + 0x2, V_0563, V_0564, V_0565,
+	V_0566, V_0567, V_0568, V_0569, V_0570, V_0571, V_0572, V_0573, V_0574, V_0575, V_0576,
+	V_0577 = 0x0,
+	V_0578 = 0x0, V_0579, V_0580, V_0581 = 0x3, V_0582,
+	V_0583 = 0x0,
+	V_0584 = 0x0, V_0585,
+	V_0586 = 0x0, V_0587,
+	V_0588 = 0x0,
+	V_0589 = 0x0, V_0590, V_0591, V_0592,
+	V_0333 = 0x0, V_0322, V_0323, V_0330, V_0337, V_0346,
+	V_0599 = 0x0, V_0600, V_0601, V_0602, V_0603,
+	V_0604 = 0x0, V_0605, V_0606, V_0607, V_0608, V_0609, V_0610, V_0611, V_0612, V_0613, V_0614, V_0615, V_0616,
+	V_0617 = -2, V_0618 = -1,
+	V_0619, V_0620, V_0621, V_0622, V_0623, V_0624, V_0625, V_0626,
+	V_0627 = 0x0, V_0628, V_0629,
+	V_0630 = 0x1, V_0631 = 0x2, V_0632 = 0x4, V_0633 = 0x8, V_0634 = 0x10, V_0635 = 0x20, V_0636 = 0x40, V_0637 = 0x80, V_0638 = 0x100,
+	V_0639 = 0x0, V_0640, V_0641, V_0642,
+	V_0643 = 0x1, V_0644, V_0335,
+	V_0646 = 0x0, V_0647 = V_0646 + 0x2, V_0648 = V_0647 + 0x2, V_0649 = V_0648 + 0x2,
+	V_0405 = 0x0, V_0406, V_0407, V_0408, V_0409, V_0410,
+	V_0411 = 0x0, V_0412, V_0413, V_0414, V_0415, V_0416, V_0417,
+	V_0418 = 0x0, V_0419, V_0420, V_0421, V_0422, V_0423,
+	V_0424 = 0x0, V_0425, V_0426, V_0427, V_0428, V_0429, V_0430, V_0431, V_0432, V_0433,
+	V_0679 = 0x0, V_0680, V_0681, V_0682, V_0683, V_0684,
+	V_0685, V_0686, V_0687, V_0688, V_0689, V_0690, V_0691,
+	V_0692, V_0693, V_0694, V_0695, V_0696, V_0697,
+	V_0698, V_0699, V_0700, V_0701, V_0702, V_0703, V_0704, V_0705, V_0706, V_0707,
+	V_0708 = -2, V_0709 = 0x0, V_0710,
+	V_0347 = 0x0, V_0712 = 0x1, V_0713 = 0x2, V_0714 = 0x4, V_0351 = V_0347 | V_0712 | V_0713 | V_0714,
+	V_0360 = 0x1, V_0717 = 0x2, V_0718 = 0x4, V_0719 = 0x8, V_0348 = V_0360 | V_0717 | V_0718 | V_0719,
+	V_0721 = 0x0, V_0722, V_0723, V_0724
+}
+int V_0164, V_0726;
+int V_0727[0x8];
+int V_0728[0x4];
+int V_0729[0x4];
+int V_0730[0xC];
+int V_0195[0xC];
+int V_0732[0x4];
+int V_0733[0xF];
+int V_0734[0x3];
+int V_0735[0xB];
+int V_0736[0x5];
+int V_0737;
+int V_0738[0x29];
+int V_0739[0x5];
+int V_0740[0xD];
+int V_0127[0x4];
+int V_0205[0x8];
+init {
+	V_0276();
+}
+main {
+	V_0213();
+	V_0214();
+	V_0210();
+	V_0211();
+	V_0212();
+}
+function V_064(V_065, V_066) {
+	V_0738[V_065] = V_069(V_0738[V_065], 0x1, 0x8, V_066, FALSE);
+}
+function V_067(V_068) {
+	set_val(ANALOG_GHOSTX, V_0730[V_0451]);
+	set_val(ANALOG_GHOSTY, V_0730[V_0453]);
+	V_0728[V_0442] = get_polar(POLAR_GHOST, POLAR_ANGLE);
+	V_0728[V_0443] = get_polar(POLAR_GHOST, POLAR_RADIUS);
+	V_0728[V_0443] = V_075(V_0728[V_0443], V_068);
+	set_polar2(POLAR_GHOST, V_0728[V_0442], V_0728[V_0443]);
+	V_0730[V_0451] = get_val(ANALOG_GHOSTX);
+	V_0730[V_0453] = get_val(ANALOG_GHOSTY);
+}
+function V_069(V_070, V_071, V_072, V_066, V_074) {
+	if(((V_070 + V_066) >= V_071) && ((V_070 + V_066) <= V_072)) {
+		V_0226(V_0490);
+		return V_070 + V_066;
+	}
+	if(V_074) {
+		if((V_066 > 0x0) && ((V_070 + V_066) > V_072)) {
+			V_0226(V_0490); 
+			return V_071; 
+		} else if((V_066 < 0x0) && ((V_070 + V_066) < V_071)) {
+			V_0226(V_0490); 
+			return V_072; 
+		}
+	}
+	V_0226(V_0489);
+	return V_0215(V_066 > 0x0, V_072, V_071);
+}
+function V_075(V_076, V_077) {
+    return (V_076 * V_077) / 0x64;
+}
+function V_078(V_079, V_080) {
+	if(V_080 >= V_0730[V_0458]) {
+		return 0x0;
+	}
+	if(V_0738[V_0553] == V_0584) {
+		switch(V_0205[V_0647 + V_0740[V_0609]]) {
+			case V_0721 {
+				return ((V_01402[V_079 + V_080 + 0x1] - V_01402[V_079 + V_080])) / (V_0730[V_0459] / get_rtime());
+			}
+			case V_0722 {
+				return ((V_01403[V_079 + V_080 + 0x1] - V_01403[V_079 + V_080])) / (V_0730[V_0459] / get_rtime());
+			}
+			case V_0723 {
+				return ((V_01405[V_079 + V_080 + 0x1] - V_01405[V_079 + V_080])) / (V_0730[V_0459] / get_rtime());
+			}
+			case V_0724 {
+				return ((V_01407[V_079 + V_080 + 0x1] - V_01407[V_079 + V_080])) / (V_0730[V_0459] / get_rtime());
+			}
+		}
+	}
+	switch(V_0205[V_0647 + V_0740[V_0609]]) {
+		case V_0721 {
+			return ((V_01401[V_079 + V_080 + 0x1] - V_01401[V_079 + V_080])) / (V_0730[V_0459] / get_rtime());
+		}
+		case V_0722 {
+			return ((V_01404[V_079 + V_080 + 0x1] - V_01404[V_079 + V_080])) / (V_0730[V_0459] / get_rtime());
+		}
+		case V_0723 {
+			return ((V_01406[V_079 + V_080 + 0x1] - V_01406[V_079 + V_080])) / (V_0730[V_0459] / get_rtime());
+		}
+		case V_0724 {
+			return ((V_01408[V_079 + V_080 + 0x1] - V_01408[V_079 + V_080])) / (V_0730[V_0459] / get_rtime());
+		}
+	}
+	return 0x0;
+}
+function V_081() {
+	V_0730[V_0450] = V_078(V_0730[V_0456] + V_0730[V_0458], V_0730[V_0454]);
+	V_0730[V_0452] = V_078(V_0730[V_0456], V_0730[V_0454]);
+}
+function V_082(V_083) {
+	V_0740[V_0609] = V_083;
+	V_094();
+	V_0733[V_0497] = TRUE;
+}
+function V_084(V_085, V_086) {
+	if(V_086 == inv(0x1)) {
+		return;
+	}
+	if(V_0732[V_0493] == PIO_XB1) {
+		V_0224(V_0194(V_086));
+	} else {
+		switch(V_086) {
+			case XB1_A { V_0220(OLED_CROSS); break; }
+			case XB1_B { V_0220(OLED_CIRCLE); break; }
+			case XB1_X { V_0220(OLED_SQUARE); break; }
+			case XB1_Y { V_0220(OLED_TRIANGLE); break; }
+			default { V_0224(V_0194(V_086)); }
+		}
+	}
+	V_0177(V_0504, (V_085 * (OLED_FONT_SMALL_HEIGHT + 0x5)) + 0x5, OLED_FONT_SMALL, V_0215(V_0735[V_0516] == V_085, OLED_BLACK, OLED_WHITE));
+}
+function V_087(V_085, V_089) {
+	V_0224(V_036(V_089));
+	V_0220(ASCII_COLON);
+	V_0220(ASCII_SPACE);
+	V_0177(V_0505, (V_085 * (OLED_FONT_SMALL_HEIGHT + 0x5)) + 0x5, OLED_FONT_SMALL, V_0215(V_0735[V_0516] == V_085, OLED_BLACK, OLED_WHITE));
+	V_084(V_085, V_0738[V_0566 + V_089]);
+}
+function V_090() {
+	switch(V_0740[V_0611]) {
+		case V_0618 {
+			switch(V_0734[V_0507]) {
+				case 0x0 {
+					V_0220(OLED_UP);
+					V_0220(ASCII_SLASH);
+					V_0220(OLED_DOWN);
+					V_0224((V_062(0xB)));
+					break;	
+				}
+				case 0x1 {
+					V_0220(V_0196(ASCII_UPPER_A));
+					V_0224((V_062(0x7)));
+					break;
+				}
+				case 0x2 {
+					V_0220(V_0196(ASCII_UPPER_B));
+					V_0224((V_062(0xA)));
+					break;
+				}
+			}
+			break;
+		}
+		case V_0620 {
+			switch(V_0734[V_0507]) {
+				case -1 {
+					V_0220(V_0196(ASCII_UPPER_A));
+					V_0224((V_062(0x6)));
+					break;
+				}
+				case 0x0 {
+					V_0220(OLED_UP);
+					V_0220(ASCII_SLASH);
+					V_0220(OLED_DOWN);
+					V_0224((V_062(0x4)));
+					break;
+				}
+				case 0x1 {
+					V_0220(OLED_LEFT);
+					V_0220(ASCII_SLASH);
+					V_0220(OLED_RIGHT);
+					V_0224((V_062(0x5)));
+					break;
+				}
+				case 0x2 {
+					V_0220(V_0196(ASCII_UPPER_B));
+					V_0224((V_062(0xA)));
+					break;
+				}
+			}
+			break;
+		}
+		case V_0625 {
+			switch(V_0734[V_0507]) {
+				case 0x0 { 
+					V_0224((V_062(0x2)));
+					break;
+				}
+				case 0x1 { 
+					V_0224(V_0194(XB1_VIEW));
+					V_0220(ASCII_SPACE);
+					V_0220(ASCII_LOWER_X);
+					V_0220(ASCII_SPACE);
+					V_0222(0x2);
+					V_0224((V_062(0x9)));
+					break;
+				}
+				case 0x2 { 
+					V_0220(OLED_UP);
+					V_0220(ASCII_SLASH);
+					V_0220(OLED_DOWN);
+					V_0224((V_062(0xB)));
+					break;
+				}
+				case 0x3 { 
+					V_0220(V_0196(ASCII_UPPER_B));
+					V_0224((V_062(0x8)));
+					break;
+				}
+			}
+			break;
+		}
+		case V_0626 {
+			switch(V_0734[V_0507]) {
+				case 0x0 { 
+					V_0220(OLED_LEFT);
+					V_0220(ASCII_SLASH);
+					V_0220(OLED_RIGHT);
+					V_0224((V_062(0x4)));
+					break;
+				}
+				case 0x1 { 
+					V_0220(OLED_UP);
+					V_0220(ASCII_SLASH);
+					V_0220(OLED_DOWN);
+					V_0224((V_062(0xB)));
+					break;
+				}
+				case 0x2 { 
+					V_0220(V_0196(ASCII_UPPER_B));
+					V_0224((V_062(0x8)));
+					break;
+				}
+			}
+			break;
+		}
+		default {
+			switch(V_0734[V_0507]) {
+				case 0x0 {
+					V_0220(OLED_UP);
+					V_0220(ASCII_SLASH);
+					V_0220(OLED_DOWN);
+					V_0224((V_062(0x4)));
+					break;
+				}
+				case 0x1 {
+					V_0220(OLED_LEFT);
+					V_0220(ASCII_SLASH);
+					V_0220(OLED_RIGHT);
+					V_0224((V_062(0x5)));
+					break;
+				}
+				case 0x2 {
+					V_0220(V_0196(ASCII_UPPER_B));
+					V_0224((V_062(0xA)));
+					break;
+				}
+			}
+		}
+	}
+	V_0182();
+}
+function V_091(V_085, V_089) {
+	V_0224(V_030(V_089));
+	V_0220(ASCII_COLON);
+	V_0220(ASCII_SPACE);
+	V_0177(V_0505, (V_085 * (OLED_FONT_SMALL_HEIGHT + 0x5)) + 0x5, OLED_FONT_SMALL, V_0215(V_0735[V_0516] == V_085, OLED_BLACK, OLED_WHITE));
+	V_0224(V_040(V_0738[V_0562 + V_089]));
+	V_0220(ASCII_SPACE);
+	V_0220(ASCII_LEFT_PARENTHESIS);
+	V_0222(V_0738[V_0562 + V_089]);
+	V_0220(ASCII_RIGHT_PARENTHESIS);
+	V_0177(V_0504, (V_085 * (OLED_FONT_SMALL_HEIGHT + 0x5)) + 0x5, OLED_FONT_SMALL, V_0215(V_0735[V_0516] == V_085, OLED_BLACK, OLED_WHITE));
+}
+function V_094() {
+	cls_oled(OLED_BLACK);
+	V_0268();
+	if(V_0740[V_0606] & V_0637) {
+		V_0246(V_0502, V_0502, OLED_FONT_MEDIUM, OLED_WHITE, V_062(0x3));
+		return;
+	}
+	if(V_0740[V_0609] == 0x2) {
+		V_0246(V_0502, V_0502, OLED_FONT_MEDIUM, OLED_WHITE, V_0198());
+	} else {
+		V_0246(V_0502, V_0506, OLED_FONT_MEDIUM, OLED_WHITE, V_0198());
+		V_0246(V_0502, 0x17, OLED_FONT_MEDIUM, OLED_WHITE, V_0208(V_0205[V_0646 + V_0740[V_0609]]));
+		V_0116(0x0);
+	}
+}
+function V_095(V_096) {
+	V_0740[V_0611] = V_096;
+	V_0733[V_0498] = 0x1;
+	V_0265();
+	V_0266(TRUE);
+	if(V_0740[V_0611] != V_0617) {
+		vm_tctrl(0x0);
+	} else {
+		V_0732[V_0493] = PIO_NONE; 
+	}
+	if(V_096 == V_0624) {
+		V_0740[V_0610] = V_0740[V_0609];
+		for(V_0164 = 0x0; V_0164 < 0x2; V_0164++) {
+			V_0735[V_0517 + V_0164] = V_0205[V_0647 + V_0164];
+			V_0735[V_0518 + V_0164] = V_0205[V_0646 + V_0164];
+		}
+	} else if(V_096 > V_0618) {
+		V_0735[V_0510] = 0x0;
+	}
+	V_0273();
+	V_0735[V_0515] = 0x0;
+	V_0735[V_0516] = 0x0;
+	V_0734[V_0507] = 0x0;
+	V_0734[V_0508] = V_0190();
+	V_0734[V_0509] = 0x0;
+}
+function V_097(V_098, V_099) {
+	if((V_098 & (0x1 << (V_0205[V_0649 + V_0740[V_099]] - 0x1))) == 0x0) {
+		V_0205[V_0649 + V_0740[V_099]] = V_0347; 
+	}
+}
+function V_0100(V_098, V_099) {
+	if((V_098 & (0x1 << (V_0205[V_0648 + V_0740[V_099]] - 0x1))) == 0x0) {
+		V_0205[V_0648 + V_0740[V_099]] = V_0360; 
+	}
+}
+function V_0103() {
+	if(V_0119(XB1_UP, TRUE)) {
+		V_0145(0x1, V_0821[V_0740[V_0611]][0x1] + V_0735[V_0510]);
+		return TRUE;
+	}
+	if(V_0119(XB1_DOWN, TRUE)) {
+		V_0145(inv(0x1), V_0821[V_0740[V_0611]][0x1] + V_0735[V_0510]);
+		return TRUE;
+	}
+	return FALSE; 
+}
+function V_0104(V_0105) {
+	return event_release(V_0105) && (get_ptime(V_0105) < 0x3E8);
+}
+function V_0106(V_0107, V_0108, V_099) {
+	switch(V_0107) {
+		case V_0721 {
+			V_097(V_01395[V_0108][0x0], V_099);
+			V_0100(V_01395[V_0108][0x1], V_099);
+			break;	
+		}
+		case V_0722 {
+			V_097(V_01396[V_0108][0x0], V_099);
+			V_0100(V_01396[V_0108][0x1], V_099);
+			break;
+		}
+		case V_0723 {
+			V_097(V_01397[V_0108][0x0], V_099);
+			V_0100(V_01397[V_0108][0x1], V_099);
+			break;
+		}
+		case V_0724 {
+			V_097(V_01398[V_0108][0x0], V_099);
+			V_0100(V_01398[V_0108][0x1], V_099);
+			break;
+		}
+	}
+}
+function V_0110(V_066) {
+	switch(V_0740[V_0611]) {
+		case V_0620 {
+			if((V_0735[V_0510] == V_0519 && V_0738[V_0320] == V_0332) ||
+				(V_0735[V_0510] == V_0522 && V_0738[V_0550] == V_0577)) {
+				V_0734[V_0507] = 0x0;
+				V_0734[V_0509] = 0x0;
+			}
+			break;
+		}
+	}
+	V_0735[V_0510] = V_069(V_0735[V_0510], 0x0, V_0821[V_0740[V_0611]][0x0], V_066, TRUE);
+	V_0273(); 
+	switch(V_0740[V_0611]) {
+		case V_0620 {
+			if((V_0735[V_0510] == V_0519 && V_0738[V_0320] == V_0332) ||
+				(V_0735[V_0510] == V_0522 && V_0738[V_0550] == V_0577)) {
+				V_0734[V_0507] = inv(0x1);
+				V_0734[V_0509] = 0x0;
+			}
+			break;
+		}
+	}
+}
+function V_0112() {
+	if(V_0119(XB1_RIGHT, FALSE)) {
+		V_0110(0x1); 
+		return TRUE;
+	}
+	else if(V_0119(XB1_LEFT, FALSE)) {
+		V_0110(inv(0x1)); 
+		return TRUE;
+	}
+	return FALSE;
+}
+function V_0113(V_0107, V_0108) {
+	switch(V_0205[V_0107]) {
+		case V_0721 {
+			switch(V_0205[V_0108]) {
+				case V_0408 {
+					V_0205[V_0108] = V_0433;
+					V_0205[V_0107] = V_0724;
+					V_094();
+					break;
+				}
+			}
+			break;
+		}
+		case V_0722 {
+			break;
+		}
+		case V_0724 {
+			switch(V_0205[V_0108]) {
+				case V_0425 {
+					V_0205[V_0108] = V_0428;
+					V_0205[V_0107] = V_0724;
+					V_094();
+					break;
+				}
+				case V_0428 {
+					V_0205[V_0108] = V_0408;
+					V_0205[V_0107] = V_0721;
+					V_094();
+					break;
+				}
+				case V_0433 {
+					V_0205[V_0108] = V_0425;
+					V_0205[V_0107] = V_0724;
+					V_094();
+					break;
+				}
+				case V_0429 {
+					V_0205[V_0108] = V_0432;
+					V_0205[V_0107] = V_0724;
+					V_094();
+					break;
+				}
+				case V_0432 {
+					V_0205[V_0108] = V_0429;
+					V_0205[V_0107] = V_0724;
+					V_094();
+					break;
+				}
+			}
+			break;
+		}
+	}
+}
+function V_0116(V_0117) {
+	if(V_0186(V_0205[V_0647 + V_0740[V_0609]], V_0205[V_0646 + V_0740[V_0609]], 0x0) != V_0347) {
+		V_0224((V_024(0x0)));
+		V_0224(V_026(V_0205[V_0649 + V_0740[V_0609]]));
+		V_0177(V_0502, 0x2A, OLED_FONT_SMALL, OLED_WHITE);
+		V_0117++; 
+	}
+	if(V_0186(V_0205[V_0647 + V_0740[V_0609]], V_0205[V_0646 + V_0740[V_0609]], 0x1) != V_0360) {
+		V_0224((V_024(0x1)));
+		V_0224(V_028(V_0205[V_0648 + V_0740[V_0609]]));
+		V_0177(V_0502, V_0215(V_0117, 0x35, 0x2A), OLED_FONT_SMALL, OLED_WHITE);
+	}
+}
+function V_0118() {
+	if(event_release(XB1_B)) {
+		V_095(V_0618);
+		return TRUE;
+	}
+	return FALSE;
+}
+function V_0119(V_0120, V_0121) {
+	if(get_ival(V_0120)) {
+		if(V_0740[V_0607] == inv(0x1)) {
+			V_0740[V_0607] = V_0120;
+		}
+		if(V_0740[V_0607] != V_0120) {
+			return FALSE;
+		}
+		if(event_press(V_0120)) {
+			return TRUE;
+		}
+		if(V_0121) {
+			if(get_ptime(V_0120) >= 0xC8) {
+                if (get_ptime(V_0120) > 0xFA0)  {
+                    V_0740[V_0608] = V_0122(0xA);
+                } else if (get_ptime(V_0120) > 0xBB8) {
+                    V_0740[V_0608] = V_0122(0x1E);
+                } else if (get_ptime(V_0120) > 0x7D0) {
+                    V_0740[V_0608] = V_0122(0x32);
+                } else if (get_ptime(V_0195) > 0x3E8) {
+                    V_0740[V_0608] = V_0122(0x46);
+                } else {
+                    V_0740[V_0608] = V_0122(0x5A);
+                }
+			} else {
+				return FALSE;
+			}
+		} else {
+			V_0740[V_0608] = V_0215(V_0740[V_0608] >= 0xC8, 0x0, V_0740[V_0608] + 0xA);
+		}
+		return !V_0740[V_0608];
+	} else if(event_release(V_0740[V_0607])) {
+		V_0265();
+	}
+	return FALSE;
+}
+function V_0122(V_0123) {
+	return V_0215(V_0740[V_0608] >= V_0123, 0x0, V_0740[V_0608] + 0xA);
+}
+function V_0124() {
+	if(V_0740[V_0611] != V_0617) {
+		V_0734[V_0509] += get_rtime();
+		if(V_0734[V_0509] >= 0xFA0) {
+			if(V_0734[V_0507] + 0x1 == V_0734[V_0508] && (V_0740[V_0611] == V_0620 && V_0735[V_0510] == V_0522 && V_0738[V_0550] == V_0577)) {
+				V_0734[V_0507] = inv(0x1);
+			} else {
+				V_0734[V_0507] = (V_0734[V_0507] + 0x1) % V_0734[V_0508];
+			}
+		    V_0734[V_0509] = 0x0;
+		    V_0733[V_0496] = TRUE;
+		}
+		return FALSE;
+	}
+	if(V_0740[V_0612] >= 0xFA0) {
+		cls_oled(OLED_BLACK);
+		return TRUE;
+	} else {
+		V_0740[V_0612] += get_rtime();
+	}
+	return FALSE;
+}
+function V_0125(V_0126, V_0127) {
+	V_0729[V_0444] = (V_0126 * inv(0x64));
+	V_0729[V_0445] = (V_0126 * 0x64);
+	V_0729[V_0446] = get_ival(V_0127);
+	if((V_0729[V_0446] >= V_0729[V_0444]) && (V_0729[V_0446] <= V_0729[V_0445])) {
+		if(!V_0730[V_0454] && V_0738[V_0553] == V_0585) {
+			switch(V_0127) {
+				case ANALOG_RY {
+					set_val(V_0127, 0x32);
+					return;
+				}
+				case ANALOG_LY {
+					set_val(V_0127, 0x64);
+					return;
+				}
+				default {
+					set_val(V_0127, 0x0);
+					return
+				}
+			}
+		} else {
+			set_val(V_0127, 0x0);
+		}
+		return;
+	}
+	V_0729[V_0447] = (V_0729[V_0446] / 0x64);
+	if(V_0729[V_0446] < V_0729[V_0444]) {
+		V_0729[V_0446] = (V_0729[V_0446] - V_0729[V_0444]) - ((V_0729[V_0447] * V_0729[V_0444]) / 0x64);
+		set_val(V_0127, clamp(V_0729[V_0446], inv(0x2710), 0x2710));
+		return;
+	}
+	if(V_0729[V_0446] > V_0729[V_0445]) {
+		V_0729[V_0446] = (V_0729[V_0446] - V_0729[V_0445]) + ((V_0729[V_0447] * V_0729[V_0445]) / 0x64);
+		set_val(V_0127, clamp(V_0729[V_0446], inv(0x2710), 0x2710));
+		return;
+	}
+}
+function V_0128(V_0129, V_0130) {
+	switch(V_0205[V_0647 + V_0740[V_0609]]) {
+		case V_0721 {
+			V_0131(V_01395[V_0205[V_0129]][0x0], V_0130);
+			break;	
+		}
+		case V_0722 {
+			V_0131(V_01396[V_0205[V_0129]][0x0], V_0130);
+			break;
+		}
+		case V_0723 {
+			V_0131(V_01397[V_0205[V_0129]][0x0], V_0130);
+			break;
+		}
+		case V_0724 {
+			V_0131(V_01398[V_0205[V_0129]][0x0], V_0130);
+			break;
+		}
+	}
+}
+function V_0131(V_0132, V_0130) {
+	V_0205[V_0130] = V_0215(V_0132 & (0x1 << (V_0205[V_0130] + 0x1) - 0x1), V_0205[V_0130] + 0x1, V_0347);
+	V_094(); 
+}
+function V_0134(V_0132, V_0136) {
+	V_0205[V_0136] = V_0215(V_0132 & (0x1 << (V_0205[V_0136] + 0x1) - 0x1), V_0205[V_0136] + 0x1, V_0360);
+	V_094(); 
+}
+function V_0137(V_0107, V_066) {
+	V_0735[V_0107] = V_069(V_0735[V_0107], 0x0, 0x3, V_066, TRUE); 
+	if(V_0735[V_0107] == V_0205[V_0647 + V_0740[V_0610]]) {
+		V_0735[V_0518 + V_0740[V_0610]] = V_0205[V_0646 + V_0740[V_0610]];
+	} else {
+		V_0735[V_0518 + V_0740[V_0610]] = 0x0; 
+	}
+}
+function V_0140(V_0129, V_0136) {
+	switch(V_0205[V_0647 + V_0740[V_0609]]) {
+		case V_0721 {
+			V_0134(V_01395[V_0205[V_0129]][0x1], V_0136);
+			break;
+		}
+		case V_0722 {
+			V_0134(V_01396[V_0205[V_0129]][0x1], V_0136);
+			break;
+		}
+		case V_0723 {
+			V_0134(V_01397[V_0205[V_0129]][0x1], V_0136);
+			break;
+		}
+		case V_0724 {
+			V_0134(V_01398[V_0205[V_0129]][0x1], V_0136);
+			break;
+		}
+	}
+}
+function V_0143(V_066) {
+	V_0735[V_0514] = V_069(V_0735[V_0514], V_0315, V_0316, V_066, TRUE);
+}
+function V_0145(V_066, V_0147) {
+	V_0738[V_0147] = V_069(V_0738[V_0147], V_0735[V_0511], V_0735[V_0512], V_066, V_0215(V_0735[V_0513] == V_0333, TRUE, FALSE));
+	switch(V_0740[V_0611]) {
+		case V_0620 {
+			if((V_0735[V_0510] == V_0519 && V_0738[V_0320] == V_0332) ||
+				(V_0735[V_0510] == V_0522 && V_0738[V_0550] == V_0577)) {
+				V_0734[V_0507] = inv(0x1); 
+				V_0734[V_0509] = 0x0; 
+			} else if((V_0735[V_0510] == V_0519 || V_0735[V_0510] == V_0522) &&
+				V_0734[V_0507] == inv(0x1)) {
+				V_0734[V_0507] = 0x0; 
+				V_0734[V_0509] = 0x0; 
+			}
+			break;
+		}
+	}
+}
+function V_0148(V_065, V_066) {
+	V_0735[V_065] = V_069(V_0735[V_065], 0x0, V_0922[V_0735[V_0517 + V_0740[V_0610]]], V_066, TRUE);
+}
+function V_0151(V_0152) {
+	if(V_0152) {
+		line_oled(0x0, 0x10, OLED_WIDTH - 0x1, 0x10, 0x1, OLED_WHITE);
+	}
+	line_oled(0x0, OLED_HEIGHT - 0x10, OLED_WIDTH - 0x1, OLED_HEIGHT - 0x10, 0x1, OLED_WHITE);
+}
+function V_0153(V_0147) {
+	switch(V_0735[V_0513]) {
+		case V_0323 {
+			V_0240(V_0502, V_0502, OLED_FONT_MEDIUM, OLED_WHITE, V_0147);
+			return;		
+		}
+		case V_0322 {
+			V_0246(V_0502, V_0502, OLED_FONT_MEDIUM, OLED_WHITE, V_08(V_0147));
+			return;
+		}
+		case V_0333 {
+			V_0246(V_0502, V_0502, OLED_FONT_SMALL, OLED_WHITE, V_0200(V_0147));
+			return;
+		}
+		case V_0337 {
+			V_0224((V_040(V_0147)));
+			if(V_0147 != 0x0) {
+				V_0220(ASCII_SPACE);
+				V_0220(ASCII_LEFT_PARENTHESIS);
+				V_0222(V_0147);
+				V_0220(ASCII_RIGHT_PARENTHESIS);
+			}
+			V_0177(V_0502, V_0502, OLED_FONT_SMALL, OLED_WHITE);
+			return;
+		}
+		case V_0330 {
+			V_0222(V_0147 * V_0317);
+			V_0220(ASCII_LOWER_M);
+			V_0220(ASCII_LOWER_S);
+			V_0177(V_0502, V_0502, OLED_FONT_MEDIUM, OLED_WHITE);
+			return;
+		}
+		case V_0346 {
+			if(V_0738[V_0558] == 0x0) {
+				V_0224((V_062(0x0)));
+			} else {
+				V_0222(V_01382[V_0147 - 0x1]);
+				V_0220(ASCII_LOWER_M);
+				V_0220(ASCII_LOWER_S);
+			}
+			V_0177(V_0502, V_0502, OLED_FONT_MEDIUM, OLED_WHITE);
+			return;
+		}
+	}
+}
+function V_0155() {
+	V_0151(TRUE);
+	V_0246(V_0502, V_0506, OLED_FONT_SMALL, OLED_WHITE, V_0202(V_0735[V_0510]));
+}
+function V_0156(V_0157, V_0158, V_079, V_0160) {
+	if((V_0735[V_0517 + V_0740[V_0610]] == V_0205[V_0647 + V_0740[V_0610]]) && (V_079 == V_0205[V_0646 + V_0740[V_0610]])) {
+		V_0220(OLED_RIGHT);
+	}
+	if((V_079 == V_0738[V_0561 + V_0740[V_0610]]) && (V_0735[V_0517 + V_0740[V_0610]] == V_0738[V_0560 + V_0740[V_0610]])) {
+		V_0220(ASCII_LEFT_BRACKET);
+		V_0224(V_0160);
+		V_0220(ASCII_RIGHT_BRACKET);
+	} else {
+		V_0224(V_0160);
+	}
+	V_0177(V_0502, V_0157, V_0158, OLED_WHITE);
+}
+function V_0161(V_0129) {
+	switch(V_0735[V_0517 + V_0740[V_0610]]) {
+		case V_0721 {
+			V_0156(0x13, OLED_FONT_SMALL, V_0215(!V_0129, V_0922[V_0721], V_0129 - 0x1), V_050(V_0215(!V_0129, V_0922[V_0721], V_0129 - 0x1)));
+			V_0156(0x1E, OLED_FONT_MEDIUM, V_0129, V_050(V_0129));
+			V_0156(0x33, OLED_FONT_SMALL, V_0215(V_0129 == V_0922[V_0721], 0x0, V_0129 + 0x1), V_050(V_0215(V_0129 == V_0922[V_0721], 0x0, V_0129 + 0x1)));
+			return;
+		}
+		case V_0722 {
+			V_0156(0x13, OLED_FONT_SMALL, V_0215(!V_0129, V_0922[V_0722], V_0129 - 0x1), V_052(V_0215(!V_0129, V_0922[V_0722], V_0129 - 0x1)));
+			V_0156(0x1E, OLED_FONT_MEDIUM, V_0129, V_052(V_0129));
+			V_0156(0x33, OLED_FONT_SMALL, V_0215(V_0129 == V_0922[V_0722], 0x0, V_0129 + 0x1), V_052(V_0215(V_0129 == V_0922[V_0722], 0x0, V_0129 + 0x1)));
+			return;
+		}
+		case V_0723 {
+			V_0156(0x13, OLED_FONT_SMALL, V_0215(!V_0129, V_0922[V_0723], V_0129 - 0x1), V_054(V_0215(!V_0129, V_0922[V_0723], V_0129 - 0x1)));
+			V_0156(0x1E, OLED_FONT_MEDIUM, V_0129, V_054(V_0129));
+			V_0156(0x33, OLED_FONT_SMALL, V_0215(V_0129 == V_0922[V_0723], 0x0, V_0129 + 0x1), V_054(V_0215(V_0129 == V_0922[V_0723], 0x0, V_0129 + 0x1)));
+			return;
+		}
+		case V_0724 {
+			V_0156(0x13, OLED_FONT_SMALL, V_0215(!V_0129, V_0922[V_0724], V_0129 - 0x1), V_056(V_0215(!V_0129, V_0922[V_0724], V_0129 - 0x1)));
+			V_0156(0x1E, OLED_FONT_MEDIUM, V_0129, V_056(V_0129));
+			V_0156(0x33, OLED_FONT_SMALL, V_0215(V_0129 == V_0922[V_0724], 0x0, V_0129 + 0x1), V_056(V_0215(V_0129 == V_0922[V_0724], 0x0, V_0129 + 0x1)));
+			return;
+		}
+	}
+}
+function V_0163(V_0164, V_0165, V_0166) {
+	if(V_0735[V_0517 + V_0740[V_0610]] == V_0164) {
+		rect_oled(V_0165 - 0x3, 0x2, 0x5 + (V_0166 * OLED_FONT_SMALL_WIDTH), OLED_FONT_SMALL_HEIGHT + 0x3, TRUE, OLED_WHITE);
+	}
+	V_0246(V_0165, V_0506, OLED_FONT_SMALL, V_0215(V_0735[V_0517 + V_0740[V_0610]] == V_0164, OLED_BLACK, OLED_WHITE), (V_048(V_0164)));
+}
+function V_0167() {
+	if(!V_0738[V_0319] || (!V_0740[V_0604] && !V_0740[V_0605])) {
+		V_0727[V_0434] = 0x0;
+		return;
+	}
+	V_0727[V_0436] = V_0738[V_0539];
+	V_0727[V_0438] = V_0738[V_0540];
+	if(V_0738[V_0541]) {
+		if(V_0740[V_0604] && V_0740[V_0605]) {
+			V_0727[V_0436] = clamp(V_0727[V_0436] + V_0738[V_0542], 0x0, 0x64);
+			V_0727[V_0438] = clamp(V_0727[V_0438] + V_0738[V_0543], 0x1, 0xC8);
+		}
+	}
+	V_0231();
+}
+function V_0168() {
+	if(!V_0740[V_0605] || ((V_0732[V_0492] == PIO_PS5) && V_0740[V_0605] && (get_ptime(V_0195[V_0461]) > 0x60))) {
+		if(V_0736[V_0529] == PS5_ADT_OFF
+			&& V_0205[V_0646 + V_0740[V_0609]] != V_0431
+			&& V_0205[V_0646 + V_0740[V_0609]] != V_0408
+			) {
+			combo_stop(V_02);
+			combo_stop(V_03);
+			combo_stop(V_04);
+			if(V_0736[V_0531 + V_0740[V_0609]] != V_0689) {
+				V_0730[V_0454] = 0x0;
+				if(event_press(V_0195[V_0461]) || event_release(V_0195[V_0461])) {
+					V_0219();
+				}
+				return;
+			}
+		}
+	}
+	if((V_0732[V_0492] == PIO_PS5) && (V_0736[V_0531 + V_0740[V_0609]] == inv(0x1))) {
+		return;
+	}
+	if(V_0740[V_0609] == V_0629) {
+		V_0169();
+		return; 
+	} else {
+		switch(V_0205[V_0647 + V_0740[V_0609]]) {
+			case V_0721 {
+				switch(V_0205[V_0646 + V_0740[V_0609]]) {
+					case V_0406 {
+						if((V_0736[V_0531 + V_0740[V_0609]] != V_0680) && get_ptime(V_0195[V_0461]) <= 0x1A0) {
+							return;
+						} else if(V_0730[V_0454] == inv(0x1)) {
+							V_0219();
+						}
+						break;	
+					}
+					case V_0407 {
+						if(V_0740[V_0605]) {
+							combo_run(V_02);
+						} else {
+							combo_stop(V_02);
+						}
+						break;
+					}
+				}
+				break;
+			}
+			case V_0722 {
+				break;
+			}
+			case V_0724 {
+				switch(V_0205[V_0646 + V_0740[V_0609]]) {
+					case V_0431 {
+						if(get_ptime(V_0195[V_0461]) <= 0x1A0) {
+							return;
+						} else if(V_0730[V_0454] == inv(0x1)) {
+							V_0219();
+						}
+						break;
+					}
+					default {
+						return;
+					}
+				}
+			}
+		}
+		V_0170();
+	}
+	if(V_0736[V_0531] == V_0409) {
+		V_0730[V_0451] = V_0730[V_0448];
+		V_0730[V_0453] = V_075(V_0730[V_0449], 0xAF);
+	} else {
+		V_0730[V_0451] = V_0730[V_0448];
+		V_0730[V_0453] = V_0730[V_0449];
+	}
+	if(!event_press(V_0195[V_0461])) {
+		if(V_0738[V_0553] == V_0584) {
+			if(abs(get_val(V_0127[V_0642]) / 0x64) >= 0x42) {
+				V_0730[V_0451] = V_075(V_0730[V_0451], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x7D, 0x12C)));
+				V_0730[V_0453] = V_075(V_0730[V_0453], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x7D, 0x12C)));
+			} else if(abs(get_val(V_0127[V_0642]) / 0x64) >= 0x21) {
+				V_0730[V_0451] = V_075(V_0730[V_0451], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x85, 0x190)));
+				V_0730[V_0453] = V_075(V_0730[V_0453], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x85, 0x190)));
+			} else if(abs(get_val(V_0127[V_0642]) / 0x64) >= 0x14) {
+				V_0730[V_0451] = V_075(V_0730[V_0451], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x73, 0x15E)));
+				V_0730[V_0453] = V_075(V_0730[V_0453], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x73, 0x15E)));
+			} else if(abs(get_val(V_0127[V_0642]) / 0x64) >= 0xA) {
+				V_0730[V_0451] = V_075(V_0730[V_0451], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x5F, 0x145)));
+				V_0730[V_0453] = V_075(V_0730[V_0453], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x5F, 0x145)));
+			}
+		} else {
+			if(abs(get_val(V_0127[V_0642]) / 0x64) >= 0x42) {
+				V_0730[V_0451] = V_075(V_0730[V_0451], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x7D, 0x12C)));
+				V_0730[V_0453] = V_075(V_0730[V_0453], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x7D, 0x12C)));
+			} else if(abs(get_val(V_0127[V_0642]) / 0x64) >= 0x21) {
+				V_0730[V_0451] = V_075(V_0730[V_0451], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0xC8, 0x190)));
+				V_0730[V_0453] = V_075(V_0730[V_0453], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0xC8, 0x190)));
+			} else if(abs(get_val(V_0127[V_0642]) / 0x64) >= 0x14) {
+				V_0730[V_0451] = V_075(V_0730[V_0451], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x85, 0x15E)));
+				V_0730[V_0453] = V_075(V_0730[V_0453], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x85, 0x15E)));
+			} else if(abs(get_val(V_0127[V_0642]) / 0x64) >= 0xA) {
+				V_0730[V_0451] = V_075(V_0730[V_0451], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x32, 0x145)));
+				V_0730[V_0453] = V_075(V_0730[V_0453], 0x64 - abs(get_val(V_0127[V_0642]) / V_0215(V_0205[V_0647 + V_0740[V_0609]] == V_0722, 0x32, 0x145)));
+			}
+		}
+	}
+	V_0235(V_01388[V_0205[V_0649 + V_0740[V_0609]]]);
+	V_0237(V_0205[V_0648 + V_0740[V_0609]]);
+	V_0239();
+	V_0232(V_0730[V_0451], V_0730[V_0453]);
+}
+function V_0169() {
+	V_0232(0x0, V_0738[V_0559] * 0x64);
+}
+function V_0170() {
+	if(event_press(V_0195[V_0461]) && (V_0732[V_0492] != PIO_PS5)) {
+		V_0219();
+	}
+	if((!V_0730[V_0458] || (V_0730[V_0454] >= (V_0730[V_0458] - 0x1)))) {
+		V_0730[V_0448] = 0x0; 
+		V_0730[V_0449] = 0x0; 
+		return;
+	}
+	if(V_0730[V_0455] < V_0730[V_0459]) {
+		V_0730[V_0448] += V_0730[V_0450];
+		V_0730[V_0449] += V_0730[V_0452];
+		V_0730[V_0455] += get_rtime();
+	} else {
+		V_0730[V_0454]++; 
+		V_0730[V_0455] = 0x0; 
+		V_081(); 
+	}
+	set_val(TRACE_6, V_0730[V_0454]);
+}
+function V_0171(V_0172, V_0173) {
+	if(V_0172) {
+		V_0125(V_0172, ANALOG_LY);
+		V_0125(V_0172, ANALOG_LX);
+	}
+	if(V_0173) {
+		V_0125(V_0173, ANALOG_RY);
+		V_0125(V_0173, ANALOG_RX);
+	}
+}
+function V_0174() {
+	if(!(V_0740[V_0606] & V_0632)) {
+		if(V_0740[V_0606] & V_0633) {
+			if(event_press(XB1_MENU)) {
+				V_0306(V_0632); 
+				V_0740[V_0615] = XB1_MENU;
+				return;
+			}
+			if(event_press(XB1_B)) {
+				V_0304(V_0633 | V_0630 | V_0636);
+				V_0740[V_0615] = XB1_B;
+				return;
+			}
+		}
+		if(!(V_0740[V_0606] & V_0635)) {
+			if(!V_0740[V_0604] && get_ival(XB1_MENU) && (get_ptime(XB1_MENU) >= 0x190)) {
+				V_0306(V_0632); 
+				V_0740[V_0607] = XB1_MENU; 
+				V_0740[V_0615] = XB1_MENU;
+				return;
+			}
+			if(event_release(XB1_MENU)) {
+				if(!(V_0740[V_0606] & V_0636)) {
+					V_0308(V_0630);
+				} else {
+					V_0304(V_0636);
+				}
+				return;
+			}
+		}
+		if(event_release(V_0195[V_0468]) && (get_ptime(V_0195[V_0468]) < 0x4E2)) {
+			V_0306(V_0633);
+			V_0304(V_0630 | V_0636);
+			return;
+		}
+		if(V_0740[V_0606] & V_0630) {
+			if(event_press(XB1_B)) {
+				V_0304(V_0630 | V_0636);
+				V_0740[V_0615] = XB1_B;
+				return;
+			}
+			if(event_press(V_0195[V_0464]) && (V_0740[V_0616] >= 0x1D8)) {
+				if(V_0740[V_0609] != V_0629) {
+					if(V_0740[V_0606] & V_0631) {
+						V_0304(V_0631); 
+					} else {
+						V_082(!V_0740[V_0609]); 
+					}
+					V_0740[V_0615] = V_0195[V_0464];
+				}
+				V_0740[V_0616] = 0x0;
+			}
+			return;
+		}
+		if(V_0740[V_0606] & V_0634) {
+			if(event_release(V_0195[V_0464])) {
+				V_0304(V_0634); 
+			}
+			return;
+		}
+		if(V_0740[V_0606] & V_0631) {
+			if(event_press(V_0195[V_0464])) {
+				V_0306(V_0634);
+				combo_run(V_07);
+				V_0740[V_0615] = V_0195[V_0464];
+				V_0740[V_0616] = 0x0; 
+			}
+			return;
+		}
+		if(!(V_0740[V_0606] & (V_0634 | V_0636))) {
+			if(get_ival(V_0195[V_0464]) && (get_ptime(V_0195[V_0464]) >= 0xC8)) {
+				V_0306(V_0631); 
+				V_0740[V_0615] = V_0195[V_0464];
+				return;
+			}
+			if(event_release(V_0195[V_0464]) && (V_0740[V_0616] >= 0x1C8)) {
+				if(V_0740[V_0609] != V_0629) {
+					V_082(!V_0740[V_0609]); 
+				}
+				V_0740[V_0616] = 0x0; 
+			}
+		} else if(V_0740[V_0606] & V_0636) {
+			if(event_press(XB1_B)) {
+				V_0304(V_0636); 
+				V_0740[V_0615] = XB1_B;
+			}
+		}
+		if(V_0740[V_0606] & V_0635) {
+			if(event_press(XB1_RT)) {
+				V_0304(V_0635);
+				V_0740[V_0615] = XB1_RT;
+			} else if(event_press(XB1_B)) {
+				V_0304(V_0635);
+				V_0740[V_0615] = XB1_B;
+			}
+			return;
+		}
+		if(!(V_0740[V_0606] & (V_0636 | V_0630 | V_0632 | V_0633))) {
+			if(get_ival(V_0195[V_0468]) && (get_ptime(V_0195[V_0468]) >= 0x4E2)) {
+				V_0306(V_0635); 
+				V_0740[V_0615] = V_0195[V_0468];
+			}
+			if((V_0738[V_0320] == V_0332) && get_ival(V_0195[V_0469]) && (get_ptime(V_0195[V_0469]) >= 0x208)) {
+				V_0306(V_0636); 
+				V_0740[V_0615] = V_0195[V_0469];
+			}
+		}
+		if(V_0740[V_0616] <= 0x1C8) {
+			V_0740[V_0616] += get_rtime();
+		}
+		return;
+	}
+	if(event_press(XB1_B)) {
+		V_0304(V_0632);
+		V_0740[V_0615] = XB1_B;
+		return;
+	}
+	if(event_release(XB1_MENU) && V_0740[V_0607] != XB1_MENU) {
+		if(!(V_0740[V_0606] & V_0633)) {
+			V_0304(V_0632);
+		}
+		return;
+	}
+}
+function V_0175() {
+	if(!V_0738[V_0544]) {
+		return;
+	}
+	if(!V_0740[V_0605] || !V_0737 || (V_0730[V_0454] == inv(0x1))) {
+		combo_stop(V_05);
+		return;
+	}
+	if(V_0740[V_0605]) {
+		V_0740[V_0613] = V_075(V_0738[V_0545], (V_0215(get_ptime(V_0195[V_0461]) >= 0xC8, 0xC8, get_ptime(V_0195[V_0461])) * 0x64) / 0xC8) * 0x64;
+	}
+	combo_run(V_05);
+}
+function V_0176() {
+	V_0277(); 
+}
+function V_0177(V_0165, V_0157, V_0158, V_0181) {
+	V_0733[V_0498]--;
+	if(V_0165 == V_0504) {
+		V_0165 = OLED_WIDTH - (V_0733[V_0498] * V_01381[V_0158]) - 0x3; 
+	} else if(V_0165 == V_0502) {
+		V_0165 = (OLED_WIDTH >> 0x1) - ((V_0733[V_0498] * V_01381[V_0158]) >> 0x1);
+	}
+	if(V_0157 == V_0503) {
+		V_0157 = OLED_HEIGHT - V_01380[V_0158] - 0x2; 
+	} else if(V_0157 == V_0502) {
+		V_0157 = (OLED_HEIGHT >> 0x1) - (V_01380[V_0158] >> 0x1);
+	}
+	puts_oled(clamp(V_0165, 0x2, 0x7F), clamp(V_0157, 0x2, 0x3F), V_0158, V_0733[V_0498], V_0181);
+	V_0733[V_0498] = 0x1;	
+}
+function V_0182() {
+	V_0177(V_0502, V_0503, OLED_FONT_SMALL, OLED_WHITE);
+}
+function V_0183(V_079) {
+	switch(V_0738[V_0552]) {
+		case V_0581 {
+			return addr(_highAdtData[V_079]);
+		}
+		case V_0582 {
+			return addr(_maxAdtData[V_079]);
+		}
+	}
+	return addr(_defaultAdtData[V_079]);
+}
+function V_0185() {
+	V_0740[V_0604] = get_ival(V_0215(V_0195[V_0460] == inv(0x1), XB1_LT, V_0195[V_0460]));
+	switch(V_0738[V_0552]) {
+		case V_0578 {
+			V_0740[V_0605] = get_ival(V_0195[V_0461]);
+			break;
+		}
+		case V_0579 {
+			V_0740[V_0605] = get_ival(V_0195[V_0461]) >= 0xD;
+			break;
+		}
+		case V_0580 {
+			V_0740[V_0605] = get_ival(V_0195[V_0461]) >= 0x26;
+			break;
+		}
+		case V_0581 {
+			V_0740[V_0605] = get_ival(V_0195[V_0461]) >= 0x33;
+			break;
+		}
+		case V_0582 {
+			V_0740[V_0605] = get_ival(V_0195[V_0461]) == 0x64;
+			break;
+		}
+	}
+	V_0740[V_0605] = get_ival(V_0195[V_0461]);
+	V_0737 = get_rumble(RUMBLE_A) + get_rumble(RUMBLE_B);
+	if(V_0732[V_0492] != get_console()) {
+		V_0736[V_0529] = PS5_ADT_OFF;
+		for(V_0164 = 0x0; V_0164 < 0x2; V_0164++) {
+			V_0736[V_0530 + V_0164] = V_0708;
+			V_0736[V_0531 + V_0164] = inv(0x1);
+		}
+		V_0732[V_0492] = get_console();
+		if(V_0732[V_0492] == PIO_PS5) {
+			if(V_0740[V_0609] == V_0629) {
+				V_0740[V_0609] = V_0627;
+			}
+		}
+		V_0219();
+	}
+	if(V_0732[V_0493] != get_controller()) {
+		V_0732[V_0493] = get_controller();
+		V_0266(TRUE);
+		if(V_0732[V_0492] != PIO_XB1 && ((V_0732[V_0493] == PIO_XB1) ^ V_0732[V_0494])) {
+		    V_0311();
+		}
+		if(V_0740[V_0611] == V_0617) {
+			if(V_0738[V_0558] == V_0583) {
+				vm_tctrl(V_0215(V_0732[V_0493] == PIO_XB1, inv(0x2), inv(0x6)));
+			} else {
+				vm_tctrl(V_01382[V_0738[V_0558] - 0x1] - 0xA);
+			}
+		}
+	}
+}
+function V_0186(V_0107, V_070, V_079) {
+	switch(V_0107) {
+		case V_0721 {
+			return V_01395[V_070][V_079];
+		}
+		case V_0722 {
+			return V_01396[V_070][V_079];
+		}
+		case V_0723 {
+			return V_01397[V_070][V_079];
+		}
+	}
+	return V_01398[V_070][V_079];
+}
+function V_0190() {
+	if(V_0740[V_0611] == V_0625) {
+		return 0x4;
+	}
+	return 0x3;
+}
+function V_0191(V_079) {
+	if(V_0740[V_0607] != inv(0x1)) {
+		return;
+	}
+	for(V_0164 = 0x0; V_0164 <= (sizeof(V_01379) / sizeof(V_01379[0x0])) - 0x1; V_0164++) {
+		if(get_ival(V_01379[V_0164]) && get_ptime(V_01379[V_0164]) >= 0x3E8) {
+			for(V_0726 = V_0460; V_0726 <= V_0470; V_0726++) {
+				if(V_0726 == V_0735[V_0515]) {
+					continue;
+				}
+				if(V_0738[V_0566 + V_0726] == V_01379[V_0164]) {
+					V_0226(V_0489); 
+					return;
+				}
+			}
+			V_0740[V_0607] = V_01379[V_0164]; 
+			V_0738[V_079] = V_01379[V_0164]; 
+			V_0226(V_0490); 
+			return;
+		}
+	}
+	if(event_press(XB1_VIEW) && (get_brtime(XB1_VIEW) <= 0xF0) && (V_0738[V_079] != inv(0x1))) {
+		V_0738[V_079] = inv(0x1); 
+		V_0226(V_0490); 
+		return;
+	}
+}
+function V_0193() {
+	switch(V_0738[V_0553]) {
+		case V_0584 {
+			switch(V_0205[V_0647 + V_0740[V_0609]]) {
+				case V_0721 {
+					return 0x4B;	
+				}
+				case V_0722 {
+					if(V_0205[V_0646 + V_0740[V_0609]] == V_0414) {
+						return 0x32;
+					}
+					return 0x42;
+				}
+				case V_0723 {
+					return 0x32;
+				}
+				case V_0724 {
+					return 0x32;
+				}
+			}
+			break;
+		}
+		case V_0585 {
+			switch(V_0205[V_0647 + V_0740[V_0609]]) {
+				case V_0721 {
+					return 0x32;
+				}
+				case V_0722 {
+					return 0x21;
+				}
+				case V_0723 {
+					return 0x21;
+				}
+				case V_0724 {
+					return 0x21;
+				}
+			}
+			break;
+		}
+	}
+	return 0x64;
+}
+function V_0194(V_0195) {
+	return V_0215(V_0195 == inv(0x1), (V_062(0x1)), V_0215(V_0732[V_0493] == PIO_XB1, V_034(V_0195), V_032(V_0195)));
+}
+function V_0196(V_0197) {
+	if(V_0732[V_0493] == PIO_XB1) {
+		return V_0197;
+	}
+	switch(V_0197) {
+		case ASCII_UPPER_A { return ASCII_PS_CROSS; }
+		case ASCII_UPPER_B { return ASCII_PS_CIRCLE; }
+		case ASCII_UPPER_X { return ASCII_PS_SQUARE; }
+		case ASCII_UPPER_Y { return ASCII_PS_TRIANGLE; }
+	}
+	return V_0197;
+}
+function V_0198() {
+	if(V_0740[V_0606] & V_0632) {
+		return (V_022(0x0));
+	} else if(V_0740[V_0606] & V_0636) {
+		return (V_022(0x5));
+ 	} else if(V_0740[V_0606] & V_0633) {
+		return (V_022(0x3));
+	} else if(V_0740[V_0606] & V_0630) {
+		return (V_022(0x1));
+	} else if(V_0740[V_0606] & V_0631) {
+		return (V_022(0x2));
+	} else if(V_0740[V_0606] & V_0635) {
+		return (V_022(0x4));
+	}
+	return V_046(V_0740[V_0609]);
+}
+function V_0199() {
+	switch(V_0195[V_0461]) {
+		case XB1_RT { return XB1_RB; }
+		case XB1_RB { return XB1_RT; }
+		case XB1_LT { return XB1_LB; }
+		case XB1_LB { return XB1_LT; }
+	}
+	return inv(0x1);
+}
+function V_0200(V_0201) {
+	switch(V_0740[V_0611]) {
+		case V_0620 {
+			switch(V_0735[V_0510]) {
+				case V_0519 {
+					return V_058(V_0201);
+				}
+				case V_0520 {
+					return V_060(V_0201);
+				}
+				case V_0523 {
+					return V_044(V_0201);
+				}
+				case V_0524 {
+					return V_042(V_0201);
+				}
+				case V_0525 {
+					return V_038(V_0201);
+				}
+			}
+			break;
+		}
+	}
+	return 0x0;
+}
+function V_0202(V_0201) {
+	switch(V_0740[V_0611]) {
+		case V_0619 {
+			return V_014(V_0201);		
+		}
+		case V_0620 {
+			return V_016(V_0201);
+		}
+		case V_0622 {
+			return V_020(V_0201);
+		}
+	}
+	return 0x0;
+}
+function V_0204(V_0205) {
+	if(V_0205 <= V_0684) {
+		return V_0721;
+	}
+	if(V_0205 <= V_0691) {
+		return V_0722;
+	}
+	if(V_0205 <= V_0697) {
+		return V_0723;
+	}
+	return V_0724;
+}
+function V_0206(V_0205) {
+	switch(V_0205) {
+		case V_0682 { return V_0709; }
+		case V_0699 { return V_0709; }
+		case V_0702 { return V_0709; }
+		case V_0707 { return V_0709; }
+	}
+	return V_0708;
+}
+function V_0208(V_0108) {
+	switch(V_0205[V_0647 + V_0740[V_0609]]) {
+		case V_0721 {
+			return V_050(V_0108);		
+		}
+		case V_0722 {
+			return V_052(V_0108);		
+		}
+		case V_0723 {
+			return V_054(V_0108);		
+		}
+	}
+	return V_056(V_0108);	
+}
+function V_0210() {
+	if(V_0738[V_0320] == V_0332) {
+		if((V_0740[V_0611] == V_0617) && !(V_0740[V_0606] & (V_0636 | V_0630 | V_0632 | V_0633 | V_0637)) && (V_0740[V_0615] == inv(0x1))) {
+			for(V_0164 = V_0460; V_0164 <= V_0470; V_0164++) {
+				if(get_ival(V_0738[V_0566 + V_0164])) {
+					if(V_01272[V_0331][V_0164] == XB1_VIEW && (V_0732[V_0493] == PIO_PS4 || V_0732[V_0493] == PIO_PS5)) {
+						set_val(PS5_TOUCH, 0x64);
+						continue;
+					}
+					else {
+						set_val(V_01272[V_0331][V_0164], get_ival(V_0738[V_0566 + V_0164]));
+					}
+					if(V_01272[V_0331][V_0164] != V_0738[V_0566 + V_0164]) {
+						set_val(V_0738[V_0566 + V_0164], 0x0);
+					}
+				}
+			}
+		}
+	}
+	if(event_release(V_0740[V_0615])) {
+		V_0740[V_0615] = inv(0x1);
+	}
+}
+function V_0211() {
+	V_0185();
+	switch(V_0740[V_0611]) {
+		case V_0617 {
+			V_0255();
+			return;
+		}
+		case V_0618 {
+			V_0256();
+			return;
+		}
+		case V_0623 {
+			V_0253();
+			return;
+		}
+		case V_0624 {
+			V_0258();
+			return;
+		}
+		case V_0625 {
+			V_0254();
+			return;
+		}
+		case V_0626 {
+			V_0257();
+			return;
+		}
+		default {
+			if(!V_0103() && !V_0112() && !V_0118()) {
+				switch(V_0740[V_0611]) {
+					case V_0620 {
+						V_0252();
+						return;
+					}
+				}
+			}
+		}
+	}
+}
+function V_0212() {
+	if(V_0740[V_0611] != V_0617) {
+		block_all_inputs();
+	}
+	else if(V_0740[V_0604]) {
+		set_val(XB1_LEFT, 0x0);	
+		set_val(XB1_DOWN, 0x0);	
+		set_val(XB1_RIGHT, 0x0);	
+		set_val(XB1_MENU, 0x0);	
+		set_val(XB1_VIEW, 0x0);	
+		set_val(XB1_Y, 0x0);		
+	}
+	if(get_ival(V_0740[V_0607])) {
+		set_val(V_0740[V_0607], 0x0);
+	}
+	else if(event_release(V_0740[V_0607])) {
+		V_0740[V_0607] = inv(0x1);
+	}
+}
+function V_0213() {
+	if(V_0124() || !V_0733[V_0496]) {
+		return;
+	}
+	cls_oled(OLED_BLACK);
+	rect_oled(0x0, 0x0, OLED_WIDTH, OLED_HEIGHT, 0x0, OLED_WHITE);
+	switch(V_0740[V_0611]) {
+		case V_0617 {
+			V_0261();
+			break;
+		}
+		case V_0618 {
+			V_0262();
+			V_090();
+			break;
+		}
+		case V_0623 {
+			V_0260();
+			break;
+		}
+		case V_0624 {
+			V_0264();
+			break;
+		}
+		case V_0625 {
+			V_0259();
+			V_090();
+			break;
+		}
+		case V_0626 {
+			V_0263();
+			V_090();
+			break;
+		}
+		default {
+			V_0155(); 
+			V_0153(V_0738[V_0821[V_0740[V_0611]][0x1] + V_0735[V_0510]]); 
+			V_090(); 
+		}
+	}
+	V_0733[V_0496] = FALSE;
+}
+function V_0214() {
+	if(!V_0733[V_0497] || combo_running(V_01)) {
+		return;
+	}
+	switch(V_0740[V_0611]) {
+		case V_0617 {
+			if(V_0740[V_0606] & V_0637) {
+				V_0271(V_0484);
+			} else if(V_0740[V_0606] & (V_0632 | V_0630 | V_0636)) {
+				V_0271(V_0486);
+			} else if(V_0740[V_0606] & V_0631) {
+				V_0271(V_0485);
+			} else if(V_0740[V_0606] & V_0633) {
+				V_0271(V_0487);
+			} else if(V_0740[V_0606] & V_0635) {
+				V_0271(V_0488);
+			} else {
+				V_0271(V_0740[V_0609]);
+			}
+			break;	
+		}
+		case V_0624 {
+			V_0271(V_0740[V_0610]);
+			break;
+		}
+		default {
+			V_0271(V_0491);
+		}
+	}
+	V_0733[V_0497] = FALSE;
+}
+function V_0215(V_0216, V_0217, V_0218) {
+	if(V_0216) {
+		return V_0217; 
+	}
+	return V_0218;
+}
+function V_0219() {
+	V_0730[V_0454] = 0x0;
+	V_0730[V_0455] = 0x0;
+	switch(V_0205[V_0647 + V_0740[V_0609]]) {
+		case V_0721 {
+			V_0730[V_0457] = V_01409[V_0205[V_0646 + V_0740[V_0609]]];
+			V_0730[V_0459] = V_01402[V_0730[V_0457]];
+			V_0730[V_0458] = V_01402[V_0730[V_0457] + 0x1];
+			V_0730[V_0456] = V_0730[V_0457] + 0x2;
+			if(V_0738[V_0553] == V_0584) {
+				V_0730[V_0448] = V_01402[V_0730[V_0456] + V_0730[V_0458]];
+				V_0730[V_0449] = V_01402[V_0730[V_0456]];
+			} else {
+				V_0730[V_0448] = V_01401[V_0730[V_0456] + V_0730[V_0458]];
+				V_0730[V_0449] = V_01401[V_0730[V_0456]];
+			}
+			break;	
+		}
+		case V_0722 {
+			V_0730[V_0457] = V_01410[V_0205[V_0646 + V_0740[V_0609]]];
+			V_0730[V_0459] = V_01403[V_0730[V_0457]];
+			V_0730[V_0458] = V_01403[V_0730[V_0457] + 0x1];
+			V_0730[V_0456] = V_0730[V_0457] + 0x2;
+			if(V_0738[V_0553] == V_0584) {
+				V_0730[V_0448] = V_01403[V_0730[V_0456] + V_0730[V_0458]];
+				V_0730[V_0449] = V_01403[V_0730[V_0456]];
+			} else {
+				V_0730[V_0448] = V_01404[V_0730[V_0456] + V_0730[V_0458]];
+				V_0730[V_0449] = V_01404[V_0730[V_0456]];
+			}
+			break;
+		}
+		case V_0723 {
+			V_0730[V_0457] = V_01411[V_0205[V_0646 + V_0740[V_0609]]];
+			V_0730[V_0459] = V_01405[V_0730[V_0457]];
+			V_0730[V_0458] = V_01405[V_0730[V_0457] + 0x1];
+			V_0730[V_0456] = V_0730[V_0457] + 0x2;
+			if(V_0738[V_0553] == V_0584) {
+				V_0730[V_0448] = V_01405[V_0730[V_0456] + V_0730[V_0458]];
+				V_0730[V_0449] = V_01405[V_0730[V_0456]];
+			} else {
+				V_0730[V_0448] = V_01406[V_0730[V_0456] + V_0730[V_0458]];
+				V_0730[V_0449] = V_01406[V_0730[V_0456]];
+			}
+			break;
+		}
+		case V_0724 {
+			V_0730[V_0457] = V_01412[V_0205[V_0646 + V_0740[V_0609]]];
+			V_0730[V_0459] = V_01407[V_0730[V_0457]];
+			V_0730[V_0458] = V_01407[V_0730[V_0457] + 0x1];
+			V_0730[V_0456] = V_0730[V_0457] + 0x2;
+			if(V_0738[V_0553] == V_0584) {
+				V_0730[V_0448] = V_01407[V_0730[V_0456] + V_0730[V_0458]];
+				V_0730[V_0449] = V_01407[V_0730[V_0456]];
+			} else {
+				V_0730[V_0448] = V_01408[V_0730[V_0456] + V_0730[V_0458]];
+				V_0730[V_0449] = V_01408[V_0730[V_0456]];
+			}
+			break;
+		}
+	}
+	V_081(); 
+	if(V_0732[V_0492] != PIO_PS5) {
+		V_094(); 
+	}
+	set_val(TRACE_1, V_0730[V_0458]);
+	set_val(TRACE_2, V_0730[V_0459]);
+}
+function V_0220(V_070) {
+	putc_oled(V_0733[V_0498], V_070); 
+	V_0733[V_0498]++; 
+}
+function V_0222(V_070) {
+	if(V_070 < 0x0) {
+		V_0220(ASCII_MINUS);	
+		V_070 = abs(V_070);
+	}
+	V_0733[V_0499] = V_070;
+	V_0733[V_0500] = 0x0;
+    do {
+        V_0733[V_0499] /= 0xA;
+        V_0733[V_0500]++;
+    } while(V_0733[V_0499]);
+    for(V_0164 = 0x0; V_0164 < V_0733[V_0500]; V_0164++) {
+        V_0733[V_0501 + V_0164] = (V_070 % 0xA) + 0x30;
+        V_070 /= 0xA;
+    }
+    for(V_0164 = V_0733[V_0500] - 0x1; V_0164 >= 0x0; V_0164--) {
+        V_0220(V_0733[V_0501 + V_0164]);
+    }
+}
+function V_0224(V_0225) {
+	do {
+		V_0220(dint8(V_0225)); 	
+		V_0225++; 							
+	} while(dint8(V_0225));
+}
+function V_0226(V_0181) {
+	V_0733[V_0496] = TRUE;
+	V_0271(V_0181);
+	combo_restart(V_01);
+}
+function V_0228(V_0127, V_070) {
+	set_val(V_0127, clamp(V_070 * (0x2710 - abs(get_val(V_0127))) / 0x2710 + get_val(V_0127), inv(0x2710), 0x2710));
+}
+function V_0231() {
+	V_0727[V_0448] = V_01414[V_0727[V_0434]] * V_0727[V_0436]
+	V_0727[V_0449] = V_01413[V_0727[V_0434]] * V_0727[V_0436];
+	V_0727[V_0434] = (V_0727[V_0434] + V_0727[V_0438]) % 0x168;
+	V_0228(V_0127[V_0642], V_0727[V_0448]);
+	V_0228(V_0127[V_0641], V_0727[V_0449]);
+}
+function V_0232(V_0165, V_0157) {
+	V_0228(V_0127[V_0642], V_0165);
+	V_0228(V_0127[V_0641], V_0157 * V_0215(V_0738[V_0556], inv(0x1), 0x1));
+}
+function V_0235(V_066) {
+	V_0730[V_0451] = V_075(V_0730[V_0451], 0x64 - (V_066));
+	V_0730[V_0453] = V_075(V_0730[V_0453], 0x64 - V_066);
+}
+function V_0237(V_066) {
+	if(V_0740[V_0604]) {
+		switch(V_0738[V_0553]) {
+			case V_0584 {
+				V_0730[V_0451] = V_075(V_0730[V_0451], (V_01154[V_066] >> 0x1));
+				V_0730[V_0453] = V_075(V_0730[V_0453], V_01154[V_066]);
+				break;	
+			}
+			case V_0585 {
+				V_0730[V_0451] = V_075(V_0730[V_0451], V_01156[V_066]);
+				V_0730[V_0453] = V_075(V_0730[V_0453], V_01157[V_066]);
+				break;
+			}
+		}
+	}
+}
+function V_0239() {
+	if(!V_0740[V_0604]) {
+		switch(V_0738[V_0553]) {
+			case V_0584 {
+				V_0730[V_0451] = V_075(V_0730[V_0451], 0x21);
+				V_0730[V_0453] = V_075(V_0730[V_0453], V_0193()); 
+				break;	
+			}
+			case V_0585 {
+				V_0730[V_0451] = V_075(V_0730[V_0451], 0x21);
+				V_0730[V_0453] = V_075(V_0730[V_0453], V_0193()); 
+				break;
+			}
+		}
+	} else {
+		switch(V_0738[V_0553]) {
+			case V_0584 {
+				if(V_0738[V_0550] == V_0577) {
+					V_067(V_01392[V_0738[V_0562 + V_0205[V_0648 + V_0740[V_0609]] - 0x1]]);
+				} else {
+					V_067(V_01392[V_0738[V_0550]]);
+				}
+				break;	
+			}
+			case V_0585 {
+				if(V_0738[V_0550] == V_0577) {
+					V_067(V_01393[V_0738[V_0562 + V_0205[V_0648 + V_0740[V_0609]] - 0x1]]);
+				} else {
+					V_067(V_01393[V_0738[V_0550]]);
+				}
+				break;	
+			}
+		}
+	}
+}
+function V_0240(V_0165, V_0157, V_0158, V_0181, V_070) {
+	V_0222(V_070);
+	V_0177(V_0165, V_0157, V_0158, V_0181);
+}
+function V_0246(V_0165, V_0157, V_0158, V_0181, V_0251) {
+	V_0224(V_0251);
+	V_0177(V_0165, V_0157, V_0158, V_0181);
+}
+function V_0252() {
+	if(event_press(XB1_A)) {
+		if(V_0735[V_0510] == V_0522 && V_0738[V_0550] == V_0577) {
+			V_095(V_0626);
+		} else if(V_0735[V_0510] == V_0519 && V_0738[V_0320] == V_0332) {
+			V_095(V_0625);
+		}
+	}
+}
+function V_0253() {
+	if(event_press(XB1_B)) {
+		V_0176();
+	}
+	else if(V_0119(XB1_UP, TRUE)) {
+		V_0738[V_0559] = V_069(V_0738[V_0559], 0x0, 0x64, 0x1, FALSE);
+	}
+	else if(V_0119(XB1_DOWN, TRUE)) {
+		V_0738[V_0559] = V_069(V_0738[V_0559], 0x0, 0x64, inv(0x1), FALSE);
+	}
+}
+function V_0254() {
+	if(event_release(XB1_B) && (get_ptime(XB1_B) < 0x3E8)) {
+		V_095(V_0620);
+		return;
+	}
+	if(V_0104(XB1_DOWN)) {
+		V_0735[V_0516] = V_069(V_0735[V_0516], 0x0, 0x2, 0x1, FALSE);
+		V_0735[V_0515] = V_069(V_0735[V_0515], 0x0, 0xA, 0x1, FALSE);
+		return;
+	}
+	if(V_0104(XB1_UP)) {
+		V_0735[V_0516] = V_069(V_0735[V_0516], 0x0, 0x2, inv(0x1), FALSE);
+		V_0735[V_0515] = V_069(V_0735[V_0515], 0x0, 0xA, inv(0x1), FALSE);
+		return;
+	}
+	V_0191(V_0566 + V_0735[V_0515]);
+}
+function V_0255() {
+	if(V_0740[V_0604]) {
+		if(get_ival(XB1_MENU) && (get_ptime(XB1_MENU) >= 0x1F4) && !(V_0740[V_0606] & V_0638)) {
+			V_0308(V_0637 | V_0638);
+			V_0740[V_0607] = XB1_MENU;
+			return;
+		}
+		if(event_release(XB1_MENU)) {
+			if(V_0740[V_0606] & V_0638) {
+				V_0304(V_0638);
+			} else {
+				V_095(V_0618);
+			}
+			return;
+		}
+		if(V_0740[V_0606] & V_0637) {
+			return;
+		}
+		if(V_0732[V_0492] == PIO_PS5) {
+			if(get_ival(XB1_VIEW) && (get_ptime(XB1_VIEW) >= 0x1F4)) {
+				V_095(V_0624);
+				for(V_0164 = 0x0; V_0164 < 0x2; V_0164++) {
+					if(V_0205[V_0646 + V_0164] == V_0414) {
+						V_0735[V_0517 + V_0164] = V_0722;
+						V_0735[V_0518 + V_0164] = V_0415;
+					}
+				}
+				return;
+			} else if(event_release(XB1_VIEW)) {
+				V_0113(V_0647 + V_0740[V_0609], V_0646 + V_0740[V_0609]);
+				return;
+			}
+		} else {
+			if(event_press(XB1_VIEW)) {
+				V_095(V_0215(V_0740[V_0609] == V_0629, V_0623, V_0624));
+				return;
+			}
+		}
+		if(event_press(XB1_RIGHT) && (V_0732[V_0492] != PIO_PS5)) {
+			V_082(V_0215(V_0740[V_0609] == V_0629, V_0627, V_0629));
+			return;
+		}
+		if(V_0740[V_0609] != V_0629) {
+			if(event_press(XB1_LEFT)) {
+				if(V_0205[V_0647 + V_0740[V_0609]] == V_0722) {
+					V_0128(V_0646 + V_0740[V_0609], V_0649 + V_0740[V_0609]);
+				} else {
+					V_0128(V_0646 + V_0740[V_0609], V_0649 + V_0740[V_0609]);
+				}
+				return;
+			}
+			if(event_press(XB1_DOWN)) {
+				V_0140(V_0646 + V_0740[V_0609], V_0648 + V_0740[V_0609]);
+				return;
+			}
+			if(get_ival(XB1_UP) && event_press(XB1_X) && (get_brtime(XB1_X) <= 0xF0)) {
+				for(V_0164 = 0x0; V_0164 < 0x2; V_0164++) {
+					V_0205[V_0647 + V_0164] = V_0738[V_0560 + V_0164];
+					V_0205[V_0646 + V_0164] = V_0738[V_0561 + V_0164];
+					V_0205[V_0649 + V_0164] = V_0347;
+					V_0205[V_0648 + V_0164] = V_0360;
+				}
+				V_0226(V_0490);
+			}
+		}
+	}
+	V_0174();
+	V_0171(V_0738[V_0554], V_0738[V_0555]);
+	if(!V_0740[V_0606]) {
+		if(V_0740[V_0604] && event_press(V_0195[V_0469])) {
+			V_094();
+		}
+		V_0168();
+		V_0167();
+		V_0175();
+	}
+	if(V_0732[V_0492] == PIO_PS5) {
+		if(!(V_0740[V_0606] & (V_0631 | V_0630 | V_0632))) {
+			V_0269();
+		}
+	}
+}
+function V_0256() {
+	if(event_release(XB1_B)) {
+		V_0277();
+		return;
+	}
+	if(event_press(XB1_A)) {
+		V_095(V_0735[V_0514]);
+		return;
+	}
+	if(V_0119(XB1_DOWN, FALSE)) {
+		V_0143(0x1);
+		return;
+	}
+	if(V_0119(XB1_UP, FALSE)) {
+		V_0143(inv(0x1));
+		return;
+	}
+}
+function V_0257() {
+	if(event_release(XB1_B)) {
+		V_095(V_0620);
+		return;
+	}
+	if(V_0119(XB1_DOWN, FALSE)) {
+		V_0735[V_0516] = V_069(V_0735[V_0516], 0x0, 0x2, 0x1, FALSE);
+		V_0735[V_0515] = V_069(V_0735[V_0515], 0x0, 0x3, 0x1, FALSE);
+		return;
+	}
+	if(V_0119(XB1_UP, FALSE)) {
+		V_0735[V_0516] = V_069(V_0735[V_0516], 0x0, 0x2, inv(0x1), FALSE);
+		V_0735[V_0515] = V_069(V_0735[V_0515], 0x0, 0x3, inv(0x1), FALSE);
+		return;
+	}
+	if(V_0119(XB1_RIGHT, FALSE)) {
+		V_064(V_0562 + V_0735[V_0515], 0x1);
+		return;
+	}
+	if(V_0119(XB1_LEFT, FALSE)) {
+		V_064(V_0562 + V_0735[V_0515], inv(0x1));
+		return;
+	}
+}
+function V_0258() {
+	if(event_release(XB1_B)) {
+		V_0176();
+		return;
+	}
+	if(event_press(XB1_A)) {
+		if(get_brtime(XB1_A) <= 0xFA) {
+			V_0176();
+			V_0740[V_0607] = XB1_A;
+		} else {
+			V_0106(V_0735[V_0517 + V_0740[V_0610]], V_0735[V_0518 + V_0740[V_0610]], V_0610);
+			V_0226(V_0490);
+			if((V_0205[V_0646 + V_0740[V_0610]] == V_0414) && (V_0735[V_0518 + V_0740[V_0610]] == V_0415)) {
+				return;
+			}
+			V_0205[V_0647 + V_0740[V_0610]] = V_0735[V_0517 + V_0740[V_0610]];
+			V_0205[V_0646 + V_0740[V_0610]] = V_0735[V_0518 + V_0740[V_0610]];
+		}
+		return;
+	}
+	if(event_press(XB1_RIGHT) || event_press(XB1_RB)) {
+		V_0137(V_0517 + V_0740[V_0610], 0x1);
+		return;
+	}
+	if(event_press(XB1_LEFT) || event_press(XB1_LB)) {
+		V_0137(V_0517 + V_0740[V_0610], inv(0x1));
+		return;
+	}
+	if(V_0119(XB1_DOWN, FALSE)) {
+		V_0148(V_0518 + V_0740[V_0610], 0x1);
+		return;
+	}
+	if(V_0119(XB1_UP, FALSE)) {
+		V_0148(V_0518 + V_0740[V_0610], inv(0x1));
+		return;
+	}
+	if(event_press(XB1_Y)) {
+		V_0740[V_0610] = !V_0740[V_0610];
+		V_0735[V_0517 + V_0740[V_0610]] = V_0205[V_0647 + V_0740[V_0610]];
+		V_0735[V_0518 + V_0740[V_0610]] = V_0205[V_0646 + V_0740[V_0610]];
+		V_0266(TRUE);
+		return;
+	}
+	if(event_press(XB1_VIEW)) {
+		V_0738[V_0560 + V_0740[V_0610]] = V_0735[V_0517 + V_0740[V_0610]];
+		V_0738[V_0561 + V_0740[V_0610]] = V_0735[V_0518 + V_0740[V_0610]];
+		V_0226(V_0490);
+	}
+}
+function V_0259() {
+	V_0151(FALSE);
+	rect_oled(0x2, (V_0735[V_0516] * (OLED_FONT_SMALL_HEIGHT + 0x5)) + 0x2, OLED_WIDTH - 0x4, OLED_FONT_SMALL_HEIGHT + 0x5, 0x1, OLED_WHITE);
+	V_087(0x0, V_0735[V_0515] - V_0735[V_0516] + 0x0);
+	V_087(0x1, V_0735[V_0515] - V_0735[V_0516] + 0x1);
+	V_087(0x2, V_0735[V_0515] - V_0735[V_0516] + 0x2);
+}
+function V_0260() {
+	V_0246(V_0502, V_0506, OLED_FONT_SMALL, OLED_WHITE, (V_062(0xC)));
+	V_0240(V_0502, 0x1C, OLED_FONT_LARGE, OLED_WHITE, V_0738[V_0559]);
+}
+function V_0261() {
+	V_0246(V_0502, V_0506, OLED_FONT_MEDIUM, OLED_WHITE, (V_010(V_0590)));
+	V_0246(V_0502, 0x19, OLED_FONT_SMALL, OLED_WHITE, (V_010(V_0591)));
+	V_0246(V_0502, 0x26, OLED_FONT_SMALL, OLED_WHITE, (V_010(V_0589)));
+	V_0224((V_010(V_0592)));
+	V_0220(ASCII_SPACE);
+	V_0222(V_01378[V_0536]);
+	V_0220(ASCII_PERIOD);
+	if(V_01378[V_0537] < 0xA) {
+		V_0222(0x0);
+	}
+	V_0222(V_01378[V_0537]);
+	V_0177(V_0502, V_0503, OLED_FONT_SMALL, OLED_WHITE);
+}
+function V_0262() {
+	V_0151(FALSE);
+	V_0246(V_0502, V_0506, OLED_FONT_SMALL, OLED_WHITE, V_012(V_0215(V_0735[V_0514] - 0x1 < V_0315, V_0316, V_0735[V_0514] - 0x1)));
+	V_0246(V_0502, V_0506 + V_01380[OLED_FONT_SMALL] + 0x1, OLED_FONT_MEDIUM, OLED_WHITE, V_012(V_0735[V_0514]));
+	V_0246(V_0502, V_0506 + V_01380[OLED_FONT_SMALL] + V_01380[OLED_FONT_MEDIUM] + 0x2, OLED_FONT_SMALL, OLED_WHITE, V_012(V_0215(V_0735[V_0514] + 0x1 > V_0316, V_0315, V_0735[V_0514] + 0x1)));
+}
+function V_0263() {
+	V_0151(FALSE);
+	rect_oled(0x2, (V_0735[V_0516] * (OLED_FONT_SMALL_HEIGHT + 0x5)) + 0x2, OLED_WIDTH - 0x4, OLED_FONT_SMALL_HEIGHT + 0x5, 0x1, OLED_WHITE);
+	V_091(0x0, V_0735[V_0515] - V_0735[V_0516] + 0x0);
+	V_091(0x1, V_0735[V_0515] - V_0735[V_0516] + 0x1);
+	V_091(0x2, V_0735[V_0515] - V_0735[V_0516] + 0x2);
+}
+function V_0264() {
+	line_oled(0x0, 0x10, OLED_WIDTH - 0x1, 0x10, 0x1, OLED_WHITE);
+	V_0163(0x0, 0x5, 0x2);
+	V_0163(0x1, 0x1B, 0x3);
+	V_0163(0x2, 0x38, 0x3);
+	V_0163(0x3, 0x59, 0x5);
+	V_0161(V_0735[V_0518 + V_0740[V_0610]]);
+}
+function V_0265() {
+	V_0740[V_0607] = inv(0x1);
+	V_0740[V_0615] = inv(0x1);
+	V_0740[V_0608] = 0x0;
+}
+function V_0266(V_0267) {
+	V_0740[V_0612] = 0x0;
+	V_0733[V_0496] = V_0267;
+	V_0733[V_0497] = TRUE;
+}
+function V_0268() {
+	V_0740[V_0612] = 0x0;
+}
+function V_0269() {
+	V_0736[V_0529] = get_adt(PS5_R2, PS5_ADT_MODE);
+	if(event_press(V_0195[V_0461]) && (V_0205[V_0646 + V_0740[V_0609]] != inv(0x1))) {
+		V_0219();
+	} else if(event_release(V_0195[V_0461])) {
+		V_0730[V_0448] = 0x0;
+		V_0730[V_0449] = 0x0;
+		V_0730[V_0450] = 0x0;
+		V_0730[V_0452] = 0x0;
+	}
+	switch(V_0736[V_0529]) {
+		case PS5_ADT_OFF {
+			if(!V_0740[V_0605]) {
+				V_0736[V_0530 + V_0740[V_0609]] = V_0708;
+				V_0736[V_0531 + V_0740[V_0609]] = inv(0x1);
+			}
+			break;
+		} default {
+			if(!V_0740[V_0605] || (V_0736[V_0531 + V_0740[V_0609]] != inv(0x1))) {
+				return;
+			}
+			for(V_0164 = 0x0; V_0164 < sizeof(_defaultAdtData) / sizeof(ps5adt); V_0164++) {
+				if(!adt_cmp(PS5_R2, V_0183(V_0164))) {
+					continue;
+				}
+				if(((V_0206(V_0164) == V_0708) || (V_0206(V_0164) != V_0736[V_0530 + V_0740[V_0609]]))) {
+					V_0313(V_0164);
+					V_0106(V_0205[V_0647 + V_0740[V_0609]], V_0205[V_0646 + V_0740[V_0609]], V_0609); 
+					V_0219(); 
+					V_094(); 
+				}
+			}
+		}
+	}
+}
+function V_0270() {
+	if(V_0738[V_0320] == V_0332) {
+		for(V_0164 = V_0460; V_0164 <= V_0470; V_0164++) {
+			V_0195[V_0164] = V_0215(V_0738[V_0566 + V_0164] == inv(0x1), V_01272[V_0331][V_0164], V_0738[V_0566 + V_0164]);
+		}
+		return;
+	}
+	for(V_0164 = V_0460; V_0164 <= V_0470; V_0164++) {
+		V_0195[V_0164] = V_01272[V_0738[V_0320]][V_0164];
+	}
+}
+function V_0271(V_0181) {
+	set_hsb(V_01275[V_0181][V_0479], V_01275[V_0181][V_0480], V_01275[V_0181][V_0481]);
+}
+function V_0273() {
+	switch(V_0740[V_0611]) {
+		case V_0619 {
+			V_0735[V_0511] = V_01385[V_0735[V_0510]][0x0];
+			V_0735[V_0512] = V_01385[V_0735[V_0510]][0x1];
+			V_0735[V_0513] = V_01385[V_0735[V_0510]][0x2];		
+			break;
+		}
+		case V_0620 {
+			V_0735[V_0511] = V_01386[V_0735[V_0510]][0x0];
+			V_0735[V_0512] = V_01386[V_0735[V_0510]][0x1];
+			V_0735[V_0513] = V_01386[V_0735[V_0510]][0x2];	
+			break;
+		}
+		case V_0621 {
+			break;
+		}
+		case V_0622 {
+			V_0735[V_0511] = V_01387[V_0735[V_0510]][0x0];
+			V_0735[V_0512] = V_01387[V_0735[V_0510]][0x1];
+			V_0735[V_0513] = V_01387[V_0735[V_0510]][0x2];	
+			break;
+		}
+		case V_0624 {
+			V_0735[V_0511] = V_0721;
+			V_0735[V_0512] = V_0724;
+			break;
+		}
+		default {
+			V_0735[V_0511] = 0x0;
+			V_0735[V_0512] = 0x0;
+			V_0735[V_0513] = 0x0;
+		}
+	}
+}
+function V_0274() {
+	for(V_0164 = V_0639; V_0164 <= V_0642; V_0164++) {
+		V_0127[V_0164] = V_01394[V_0738[V_0548]][V_0164];
+	}
+}
+function V_0275() {
+	if(V_0738[V_0321]) {
+		block_rumble();	
+	} else {
+		reset_rumble();
+	}
+}
+function V_0276() {
+	V_0295();
+	if(V_0303(0x0, 0x1)) {
+		V_0738[V_0319] = V_0303(FALSE, TRUE);
+		V_0738[V_0539] = V_0303(0x1, 0x64);
+		V_0738[V_0540] = V_0303(0x1, 0x64);
+		V_0738[V_0541] = V_0303(FALSE, TRUE);
+		V_0738[V_0542] = V_0303(inv(0x64), 0x64);
+		V_0738[V_0543] = V_0303(inv(0x64), 0x64);
+		V_0738[V_0544] = V_0303(FALSE, TRUE);
+		V_0738[V_0545] = V_0303(0x0, 0x64);
+		V_0738[V_0546] = V_0303(0x1, 0x7D);
+		V_0738[V_0320] = V_0303(V_0331, V_0332);
+		V_0738[V_0548] = V_0303(V_0331, V_0335);
+		V_0738[V_0549] = V_0303(0x1, 0x8);
+		V_0738[V_0550] = V_0303(0x0, 0x8);
+		V_0738[V_0551] = V_0303(V_0586, V_0587);
+		V_0738[V_0552] = V_0303(0x0, 0x4);
+		V_0738[V_0553] = V_0303(0x0, 0x1);
+		V_0738[V_0554] = V_0303(0x0, 0x19);
+		V_0738[V_0555] = V_0303(0x0, 0x19);
+		V_0738[V_0556] = V_0303(FALSE, TRUE);
+		V_0738[V_0321] = V_0303(FALSE, TRUE);
+		V_0738[V_0558] = V_0303(0x0, 0x3);
+		V_0738[V_0559] = V_0303(0x0, 0x64);
+		for(V_0164 = 0x0; V_0164 < 0x2; V_0164++) {
+			V_0738[V_0560 + V_0164] = V_0303(V_0721, V_0724);
+			V_0738[V_0561 + V_0164] = V_0303(0x0, 0xA);
+			V_0205[V_0647 + V_0164] = V_0738[V_0560 + V_0164];
+			V_0205[V_0646 + V_0164] = V_0738[V_0561 + V_0164];
+		}
+		for(V_0164 = 0x0; V_0164 < 0x4; V_0164++) {
+			V_0738[V_0562 + V_0164] = V_0303(0x1, 0x8);
+		}
+		for(V_0164 = V_0460; V_0164 <= V_0470; V_0164++) {
+			V_0738[V_0566 + V_0164] = V_0303(inv(0x1), PS5_TOUCH);
+		}
+	} else {
+		V_0738[V_0320] = V_0331;
+		V_0738[V_0548] = V_0331;
+		V_0738[V_0549] = 0x4;
+		V_0738[V_0550] = 0x4;
+		V_0738[V_0539] = 0x3;
+		V_0738[V_0540] = 0xE;
+		V_0738[V_0542] = 0x0;
+		V_0738[V_0543] = 0x0;
+		V_0738[V_0545] = 0x41;
+		V_0738[V_0546] = V_0215(get_controller() == PIO_XB1, 0x4, 0x7); 
+		V_0738[V_0554] = 0x4;
+		V_0738[V_0555] = 0x4;
+		V_0738[V_0551] = V_0587;
+		V_0738[V_0553] = V_0584;
+		if(V_0318) {
+			V_0738[V_0556] = TRUE;
+		}
+		for(V_0164 = 0x0; V_0164 < 0x4; V_0164++) {
+			V_0738[V_0562 + V_0164] = V_0738[V_0550];	
+		}
+		for(V_0164 = V_0460; V_0164 <= V_0470; V_0164++) {
+			if((get_controller() == PIO_PS4 || get_controller() == PIO_PS5) && (V_01272[V_0331][V_0164] == XB1_VIEW)) {
+				V_0738[V_0566 + V_0164] = PS5_TOUCH;
+			} else {
+				V_0738[V_0566 + V_0164] = V_01272[V_0331][V_0164];
+			}
+		}
+	}
+	V_0312();
+	V_095(V_0617);
+	V_0205[V_0648] = V_0360;
+	V_0205[V_0648 + 0x1] = V_0360;
+	V_0740[V_0609] = V_0629;
+}
+function V_0277() {
+	V_0295();
+	V_0301(0x1, 0x0, 0x1);
+	V_0301(V_0738[V_0319], FALSE, TRUE);
+	V_0301(V_0738[V_0539], 0x1, 0x64);
+	V_0301(V_0738[V_0540], 0x1, 0x64);
+	V_0301(V_0738[V_0541], FALSE, TRUE);
+	V_0301(V_0738[V_0542], inv(0x64), 0x64);
+	V_0301(V_0738[V_0543], inv(0x64), 0x64);
+	V_0301(V_0738[V_0544], FALSE, TRUE);
+	V_0301(V_0738[V_0545], 0x0, 0x64);
+	V_0301(V_0738[V_0546], 0x1, 0x7D);
+	V_0301(V_0738[V_0320], V_0331, V_0332);
+	V_0301(V_0738[V_0548], V_0331, V_0335);
+	V_0301(V_0738[V_0549], 0x1, 0x8);
+	V_0301(V_0738[V_0550], 0x0, 0x8);
+	V_0301(V_0738[V_0551], V_0586, V_0587);
+	V_0301(V_0738[V_0552], 0x0, 0x4);
+	V_0301(V_0738[V_0553], 0x0, 0x1);
+	V_0301(V_0738[V_0554], 0x0, 0x19);
+	V_0301(V_0738[V_0555], 0x0, 0x19);
+	V_0301(V_0738[V_0556], FALSE, TRUE);
+	V_0301(V_0738[V_0321], FALSE, TRUE);
+	V_0301(V_0738[V_0558], 0x0, 0x3);
+	V_0301(V_0738[V_0559], 0x0, 0x64);
+	for(V_0164 = 0x0; V_0164 < 0x2; V_0164++) {
+		V_0301(V_0738[V_0560 + V_0164], V_0721, V_0724);
+		V_0301(V_0738[V_0561 + V_0164], 0x0, 0xA);
+	}
+	for(V_0164 = 0x0; V_0164 < 0x4; V_0164++) {
+		V_0301(V_0738[V_0562 + V_0164], 0x1, 0x8);
+	}
+	for(V_0164 = V_0460; V_0164 <= V_0470; V_0164++) {
+		V_0301(V_0738[V_0566 + V_0164], inv(0x1), PS5_TOUCH);
+	}
+	V_0312();
+	V_095(V_0617);
+}
+function V_0278(V_0279) {
+	V_0739[V_0602] = 0x0; 
+	while (V_0279) { 
+		V_0739[V_0602]++; 
+		V_0279 = abs(V_0279 >> 0x1);
+	}
+	return V_0739[V_0602];
+}
+function V_0280(V_0281, V_0282) {
+	V_0739[V_0602] = max(V_0278(V_0281), V_0278(V_0282));
+	if (V_0283(V_0281, V_0282)) {
+		V_0739[V_0602]++;
+	}
+	return V_0739[V_0602];
+}
+function V_0283(V_0281, V_0282) {
+	return (V_0281 < 0x0) || (V_0282 < 0x0);
+}
+function V_0286(V_0287) { 
+	return 0x1 << clamp(V_0287 - 0x1, 0x0, 0x1F);
+}
+function V_0288(V_0287) {
+	if (V_0287 == 0x20) return inv(0x1);
+	return 0x7FFFFFFF >> (0x1F - V_0287);
+}
+function V_0290(V_0287) {
+	return V_0288(V_0287 - 0x1);
+}
+function V_0292(V_0279, V_0287) {
+	if (V_0279 < 0x0) { 
+		return (abs(V_0279) & V_0290(V_0287)) | V_0286(V_0287);
+	}
+	return V_0279 & V_0290(V_0287); 
+}
+function V_0295() {
+	V_0739[V_0601] = SPVAR_1; 
+	V_0739[V_0599] = 0x0; 
+	V_0739[V_0603] = 0x0;
+}
+function V_0296(V_0279, V_0287) {
+	if (V_0279 & V_0286(V_0287)) {
+		return 0x0 - (V_0279 & V_0290(V_0287));
+	}
+	return V_0279 & V_0290(V_0287);
+}
+function V_0299(V_0300) {
+	return get_pvar(V_0300, 0x80000000, 0x7FFFFFFF, 0x0);
+}
+function V_0301(V_0279, min, max) {
+	V_0739[V_0600] = V_0280(min, max);
+	V_0279 = clamp(V_0279, min, max);
+	if (V_0283(min, max)) {
+		V_0279 = V_0292(V_0279, V_0739[V_0600]);
+	}
+	V_0279 = V_0279 & V_0288(V_0739[V_0600]); 
+	if (V_0739[V_0600] >= 0x20 - V_0739[V_0599]) { 
+		V_0739[V_0603] = V_0739[V_0603] | (V_0279 << V_0739[V_0599]);
+		set_pvar(V_0739[V_0601], V_0739[V_0603]);
+		V_0739[V_0601]++;
+		V_0739[V_0600] -= (0x20 - V_0739[V_0599]);
+		V_0279 = V_0279 >> (0x20 - V_0739[V_0599]);
+		V_0739[V_0599] = 0x0;
+		V_0739[V_0603] = 0x0;
+	}
+	V_0739[V_0603] = V_0739[V_0603] | (V_0279 << V_0739[V_0599]);
+	V_0739[V_0599] += V_0739[V_0600];
+	if (!V_0739[V_0599]) {
+		V_0739[V_0603] = 0x0;
+	}
+	set_pvar(V_0739[V_0601], V_0739[V_0603]);
+}
+function V_0303(min, max) {
+	V_0739[V_0600] = V_0280(min, max);
+	V_0739[V_0603] = (V_0299(V_0739[V_0601]) >> V_0739[V_0599]) & V_0288(V_0739[V_0600]);
+	if (V_0739[V_0600] >= 0x20 - V_0739[V_0599]) {
+		V_0739[V_0603] = (V_0739[V_0603] & V_0288(0x20 - V_0739[V_0599])) | ((V_0299(V_0739[V_0601] + 0x1) & V_0288(V_0739[V_0600] - (0x20 - V_0739[V_0599]))) << (0x20 - V_0739[V_0599]));
+	}
+	V_0739[V_0599] += V_0739[V_0600];
+	V_0739[V_0603] = V_0739[V_0603] & V_0288(V_0739[V_0600]); 
+	if (V_0739[V_0599] >= 0x20) {
+		V_0739[V_0601]++;
+		V_0739[V_0599] -= 0x20;
+	}
+	if (V_0283(min, max)) { 
+		V_0739[V_0603] = V_0296(V_0739[V_0603], V_0739[V_0600]); 
+	}
+	if (V_0739[V_0603] < min || V_0739[V_0603] > max) { 
+		return 0x0; 
+	}
+	return V_0739[V_0603];
+}
+function V_0304(V_0305) {
+	V_0740[V_0606] &= ~V_0305;
+	V_0310(); 
+}
+function V_0306(V_0305) {
+	V_0740[V_0606] |= V_0305;
+	V_0310(); 
+}
+function V_0308(V_0305) {
+	V_0740[V_0606] ^= V_0305;
+	V_0310(); 
+}
+function V_0310() {
+	V_0733[V_0497] = TRUE;
+	V_0266(FALSE);
+	V_094();
+}
+function V_0311() {
+	V_0732[V_0494] = !V_0732[V_0494];
+	set_remapper(XB1_VIEW, PS5_TOUCH);	
+}
+function V_0312() {
+	V_0270();
+	V_0274();
+	V_0275();
+	V_0740[V_0614] = V_0738[V_0546] * V_0317;
+	if(V_0738[V_0320] != V_0332) {
+		switch(get_console()) {
+			case PIO_PS4 {
+				V_0195[V_0468] = PS4_TOUCH;
+				V_0738[V_0574] = PS4_TOUCH;
+				break;
+			}
+			case PIO_PS5 {
+				V_0195[V_0468] = PS5_TOUCH;
+				V_0738[V_0574] = PS5_TOUCH;
+				break;
+			}
+			default {
+				V_0195[V_0468] = XB1_VIEW;
+				V_0738[V_0574] = XB1_VIEW;
+			}
+		}
+	}
+	V_0195[V_0471] = V_0199();
+}
+function V_0313(V_0108) {
+	V_0205[V_0647 + V_0740[V_0609]] = V_0204(V_0108); 
+	V_0205[V_0646 + V_0740[V_0609]] = V_01399[V_0108]; 
+	V_0736[V_0530 + V_0740[V_0609]] = V_0206(V_0108); 
+	V_0736[V_0531 + V_0740[V_0609]] = V_0108; 
+}
+combo V_00 {
+	set_val(XB1_LEFT, 0x64);
+	wait(0x30);
+}
+combo V_01 {
+	wait(0xF0);
+	V_0733[V_0497] = V_0215((V_0740[V_0607] == inv(0x1)) || (V_0740[V_0611] == V_0625), TRUE, FALSE);
+}
+combo V_02 {
+	set_val(V_0195[V_0461], 0x64);
+	wait(0xB8);
+	set_val(V_0195[V_0461], 0x0);
+	wait(0xB8);
+}
+combo V_03 {
+	set_val(V_0195[V_0461], 0x64);
+	wait(0x48);
+	set_val(V_0195[V_0461], 0x0);
+	wait(0x48);
+}
+combo V_04 {
+	set_val(V_0195[V_0461], 0x64);
+	wait(0xD0);
+	set_val(V_0195[V_0461], 0x0);
+	wait(0xD0);
+}
+combo V_05 {
+	V_0228(V_0127[V_0640], inv(V_0740[V_0613]));
+	V_0228(V_0127[V_0639], V_0740[V_0613] >> 0x1);
+	wait(V_0740[V_0614]);
+	V_0228(V_0127[V_0640], V_0740[V_0613]);
+	V_0228(V_0127[V_0639], V_0740[V_0613] >> 0x1);
+	wait(V_0740[V_0614]);
+	V_0228(V_0127[V_0640], inv(V_0740[V_0613]));
+	V_0228(V_0127[V_0639], inv(V_0740[V_0613]) >> 0x1);
+	wait(V_0740[V_0614]);
+	V_0228(V_0127[V_0640], V_0740[V_0613]);
+	V_0228(V_0127[V_0639], inv(V_0740[V_0613]) >> 0x1);
+	wait(V_0740[V_0614]);
+}
+combo V_06 {
+	set_val(V_0195[V_0464], 0x64);
+	wait(0x60);
+}
+combo V_07 {
+	wait(0x2D0);
+	V_0304(V_0631);
+}
+const int8 V_01413[] = { 
+     0x0,   0x2,   0x3,   0x5,   0x7,   0x9,  0xA,  0xC,  0xE,  0x10,  0x11,  0x13,  0x15,  0x17,  0x18,  0x1A,  0x1B,  0x1D,
+    0x1F,  0x21,  0x22,  0x24,  0x26,  0x27,  0x29,  0x2A,  0x2C,  0x2E,  0x2F,  0x31,  0x32,  0x34,  0x35,  0x36,  0x38,  0x39,
+    0x3B,  0x3C,  0x3E,  0x3F,  0x40,  0x42,  0x43,  0x44,  0x45,  0x47,  0x48,  0x49,  0x4A,  0x4B,  0x4C,  0x4E,  0x4F,  0x50,
+    0x51,  0x52,  0x53,  0x54,  0x55,  0x55,  0x56,  0x57,  0x58,  0x59,  0x59,  0x5A,  0x5B,  0x5B,  0x5C,  0x5C,  0x5D,  0x5D,
+    0x5E,  0x5E,  0x5F,  0x5F,  0x60,  0x60,  0x60,  0x60,  0x61,  0x61,  0x61,  0x61,  0x61,  0x61,  0x61,  0x61,  0x61,  0x61,
+    0x61,  0x61,  0x61,  0x61,  0x61,  0x60,  0x60,  0x60,  0x60,  0x5F,  0x5F,  0x5E,  0x5E,  0x5D,  0x5D,  0x5C,  0x5C,  0x5B,
+    0x5B,  0x5A,  0x59,  0x59,  0x58,  0x57,  0x56,  0x55,  0x55,  0x54,  0x53,  0x52,  0x51,  0x50,  0x4F,  0x4E,  0x4C,  0x4B,
+    0x4A,  0x49,  0x48,  0x47,  0x45,  0x44,  0x43,  0x42,  0x40,  0x3F,  0x3E,  0x3C,  0x3B,  0x39,  0x38,  0x36,  0x35,  0x34,
+    0x32,  0x31,  0x2F,  0x2E,  0x2C,  0x2A,  0x29,  0x27,  0x26,  0x24,  0x22,  0x21,  0x1F,  0x1D,  0x1B,  0x1A,  0x18,  0x17,
+    0x15,  0x13,  0x11,  0x10,  0xE,  0xC,  0xA,   0x9,   0x7,   0x5,   0x3,   0x2,
+     0x0,  -2,  -3,  -5,  -7,  -9, -10, -12, -14, -16, -17, -19, -21, -23, -24, -26, -27, -29,
+   -31, -33, -34, -36, -38, -39, -41, -42, -44, -46, -47, -49, -50, -52, -53, -54, -56, -57,
+   -59, -60, -62, -63, -64, -66, -67, -68, -69, -71, -72, -73, -74, -75, -76, -78, -79, -80,
+   -81, -82, -83, -84, -85, -85, -86, -87, -88, -89, -89, -90, -91, -91, -92, -92, -93, -93,
+   -94, -94, -95, -95, -96, -96, -96, -96, -97, -97, -97, -97, -97, -97, -97, -97, -97, -97,
+   -97, -97, -97, -97, -97, -96, -96, -96, -96, -95, -95, -94, -94, -93, -93, -92, -92, -91,
+   -91, -90, -89, -89, -88, -87, -86, -85, -85, -84, -83, -82, -81, -80, -79, -78, -76, -75,
+   -74, -73, -72, -71, -69, -68, -67, -66, -64, -63, -62, -60, -59, -57, -56, -54, -53, -52,
+   -50, -49, -47, -46, -44, -42, -41, -39, -38, -36, -34, -33, -31, -29, -27, -26, -24, -23,
+   -21, -19, -17, -16, -14, -12, -10,  -9,  -7,  -5,  -3,  -2
+};
+const int8 V_01414[] = {
+   0x64, 0x64,  0x63,  0x63,  0x63,  0x62,  0x62,  0x61,  0x60,  0x60,  0x5F,  0x5F,  0x5E,  0x5D,  0x5C,  0x5C,  0x5B,  0x5A,
+    0x59,  0x59,  0x58,  0x57,  0x56,  0x55,  0x54,  0x53,  0x53,  0x51,  0x50,  0x4F,  0x4E,  0x4D,  0x4C,  0x4B,  0x49,  0x48,
+    0x47,  0x46,  0x45,  0x43,  0x42,  0x41,  0x3F,  0x3E,  0x3D,  0x3B,  0x3A,  0x39,  0x37,  0x36,  0x34,  0x33,  0x32,  0x30,
+    0x2F,  0x2E,  0x2C,  0x2B,  0x2A,  0x28,  0x27,  0x25,  0x24,  0x23,  0x21,  0x20,  0x1F,  0x1D,  0x1C,  0x1B,  0x19,  0x18,
+    0x17,  0x15,  0x14,  0x13,  0x11,  0x10,  0xF,  0xD,  0xC,  0xB,   0x9,   0x8,   0x7,   0x5,   0x4,   0x3,   0x1,   0x0,
+    -2,  -3,  -4,  -5,  -7,  -8,  -9, -11, -12, -13, -15, -16, -17, -19, -20, -21, -23, -24,
+   -25, -27, -28, -29, -31, -32, -33, -35, -36, -37, -39, -40, -42, -43, -44, -46, -47, -48,
+   -50, -51, -52, -54, -55, -57, -58, -59, -61, -62, -63, -65, -66, -67, -69, -70, -71, -72,
+   -73, -75, -76, -77, -78, -79, -80, -81, -83, -83, -84, -85, -86, -87, -88, -89, -89, -90,
+   -91, -92, -92, -93, -94, -95, -95, -96, -96, -97, -98, -98, -99, -99, -99, -100, -100, -100,
+   -99, -99, -99, -98, -98, -97, -96, -96, -95, -95, -94, -93, -92, -92, -91, -90, -89, -89,
+   -88, -87, -86, -85, -84, -83, -83, -81, -80, -79, -78, -77, -76, -75, -73, -72, -71, -70,
+   -69, -67, -66, -65, -63, -62, -61, -59, -58, -57, -55, -54, -52, -51, -50, -48, -47, -46,
+   -44, -43, -42, -40, -39, -37, -36, -35, -33, -32, -31, -29, -28, -27, -25, -24, -23, -21,
+   -20, -19, -17, -16, -15, -13, -12, -11,  -9,  -8,  -7,  -5,  -4,  -3,  -2,   0x0,   0x1,   0x3,
+     0x4,   0x5,   0x7,   0x8,   0x9,  0xB,  0xC,  0xD,  0xF,  0x10,  0x11,  0x13,  0x14,  0x15,  0x17,  0x18,  0x19,  0x1B,
+    0x1C,  0x1D,  0x1F,  0x20,  0x21,  0x23,  0x24,  0x25,  0x27,  0x28,  0x2A,  0x2B,  0x2C,  0x2E,  0x2F,  0x30,  0x32,  0x33,
+    0x34,  0x36,  0x37,  0x39,  0x3A,  0x3B,  0x3D,  0x3E,  0x3F,  0x41,  0x42,  0x43,  0x45,  0x46,  0x47,  0x48,  0x49,  0x4B,
+    0x4C,  0x4D,  0x4E,  0x4F,  0x50,  0x51,  0x53,  0x53,  0x54,  0x55,  0x56,  0x57,  0x58,  0x59,  0x59,  0x5A,  0x5B,  0x5C,
+    0x5C,  0x5D,  0x5E,  0x5F,  0x5F,  0x60,  0x60,  0x61,  0x62,  0x62,  0x63,  0x63,  0x63, 0x64
+} º­ðº­¾ïº­ðº­¾ï
